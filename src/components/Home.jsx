@@ -1,7 +1,7 @@
 import Hero from './Hero'
 import About from './About'
 import News from './News'
-import Portfolio from './Portfolio'
+import Research from './Research'
 import Featured from './Featured'
 
 /**
@@ -32,9 +32,9 @@ export default function Home() {
     <>
       <Hero />
       <About />
-      <Portfolio />
-      <News />
+      <Research />
       <Featured />
+      <News />
     </>
   )
 }

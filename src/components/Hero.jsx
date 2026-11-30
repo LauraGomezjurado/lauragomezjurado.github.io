@@ -85,7 +85,7 @@ export default function Hero() {
               learning, from optimization and training dynamics to mechanistic
               interpretability and alignment. I currently work with{' '}
               <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>
-                Belinda&nbsp;Li and Jacob&nbsp;Andreas at MIT
+                Belinda&nbsp;Li and Prof.&nbsp;Jacob&nbsp;Andreas at MIT
               </strong>{' '}
               on programmatic attention for{' '}
               <a
@@ -100,7 +100,7 @@ export default function Hero() {
               Previously, I studied model editing methods such as task arithmetic and their
               downstream effects (
               <a
-                href="https://arxiv.org/abs/2505.24262"
+                href="https://openreview.net/forum?id=B19MBDrvlM"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="link-editorial"
@@ -128,7 +128,7 @@ export default function Hero() {
           {/* Two short lines, each ending left of x=340, where a horizontal
               leader painted into the plate begins at every common viewport. */}
           <div ref={cueRef} className="mt-6 space-y-2">
-            <a href="mailto:lpgomez@stanford.edu" className="link-editorial link-bare mono block w-fit">
+            <a href="mailto:lpgomez@stanford.edu" className="link-editorial link-bare mono block w-fit" style={{ fontSize: '0.95rem' }}>
               lpgomez [at] stanford.edu
             </a>
             {/* The painted marks that used to sit in the Contact section,

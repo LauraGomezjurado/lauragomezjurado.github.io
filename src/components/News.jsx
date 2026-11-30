@@ -20,56 +20,93 @@ function Paper({ href, children }) {
   )
 }
 
+/**
+ * What goes in News: dated events in Laura's path (joining a program or lab,
+ * internships, fellowships, awards, competitions, talks, policy events), papers
+ * only when a venue accepted them, and press as one line each. Preprints and
+ * papers under review are left to the Research list.
+ */
 const newsItems = [
   {
-    date: 'Sep 2026',
+    date: 'Nov 2026',
+    year: '2026',
+    content: <>Interviewed by <a href="https://ngc.nikkei.com/hclab/article/DGXZQOLM168G20W6A111C2000000/" target="_blank" rel="noopener noreferrer" className="link-editorial">Nikkei HC Lab</a>.</>,
+    badge: 'Featured',
+  },
+  {
+    date: 'Oct 2026',
+    year: '2026',
+    content: <><Paper href="https://arxiv.org/abs/2604.13082">The Long Delay to Arithmetic Generalization</Paper> at the NeurIPS 2026 Interpretability as a Science WS.</>,
+    badge: 'Paper',
+  },
+  {
+    date: 'Sep 2026 to now',
     year: '2026',
     content: (
       <>
         Joined <a href="https://sparai.org/" target="_blank" rel="noopener noreferrer" className="link-editorial">SPAR</a> with <a href="https://belindal.github.io/" target="_blank" rel="noopener noreferrer" className="link-editorial">Belinda Li</a> (Anthropic) and{' '}
-        <a href="https://www.mit.edu/~jda/" target="_blank" rel="noopener noreferrer" className="link-editorial">Jacob Andreas</a> (MIT) on{' '}
+        <a href="https://www.mit.edu/~jda/" target="_blank" rel="noopener noreferrer" className="link-editorial">Prof. Jacob Andreas</a> (MIT) on{' '}
         <a href="https://sparai.org/projects/f26/" target="_blank" rel="noopener noreferrer" className="link-editorial">programmatic attention in real transformers</a>.
       </>
     ),
-    badge: 'Ongoing',
+    badge: 'Research',
   },
   {
     date: 'June to Sep 2026',
     year: '2026',
     content: <>AI Residency at <a href="https://www.lila.ai/" target="_blank" rel="noopener noreferrer" className="link-editorial">Lila Sciences</a>.</>,
+    badge: 'Industry',
   },
   {
     date: 'June 2026',
     year: '2026',
-    content: <><Paper href="https://arxiv.org/abs/2605.16341">Orth-Dion</Paper> accepted to the ICML 2026 CoLoRAI workshop.</>,
-    badge: 'Accepted',
+    content: <><Paper href="https://arxiv.org/abs/2605.16341">Orth-Dion</Paper> at the ICML 2026 CoLoRAI WS.</>,
+    badge: 'Paper',
   },
   {
-    date: 'May 2026',
+    date: 'Apr 2026',
     year: '2026',
-    content: <><Paper href="https://openreview.net/forum?id=lDs4vkSX7J">Which Geometry on Which Layer?</Paper> under review.</>,
-    badge: 'Preprint',
+    content: <><Paper href="https://openreview.net/forum?id=lDs4vkSX7J">The Geometry of Spectral Gradient Descent</Paper>, oral at the ICLR 2026 GRaM WS.</>,
+    badge: 'Oral',
   },
-  { date: 'Apr 2026', year: '2026', content: 'Oral at the ICLR 2026 GRaM workshop.', badge: 'Oral' },
-  { date: 'Mar 2026', year: '2026', content: '“The Long Delay to Arithmetic Generalization” under review.', badge: 'Preprint' },
   {
     date: 'Feb 2026',
     year: '2026',
-    content: <><Paper href="https://arxiv.org/abs/2505.24262">On Fairness of Task Arithmetic</Paper> accepted to ICLR 2026.</>,
-    badge: 'Accepted',
+    content: <>Joined the <a href="https://sparai.org/" target="_blank" rel="noopener noreferrer" className="link-editorial">Supervised Program for Alignment Research (SPAR)</a> with <a href="https://www.uzaymacar.com/" target="_blank" rel="noopener noreferrer" className="link-editorial">Uzay Macar</a> (Anthropic) on interpretability of latent reasoning models.</>,
+    badge: 'Research',
   },
-  { date: 'Feb 2026', year: '2026', content: 'Joined SPAR with Uzay Macar (Anthropic) on interpretability of latent reasoning models.' },
-  { date: 'June to Aug 2025', year: '2025', content: 'Research internship at Microsoft Research.' },
-  { date: 'Jan 2025', year: '2025', content: 'Featured in Mission Magazine, Issue 12.' },
-  { date: 'Jan 2025', year: '2025', content: 'Youth Delegate at the World Economic Forum in Davos.' },
-  { date: 'Dec 2024', year: '2024', content: 'Presented AI for respiratory disease detection at Prototypes for Humanity, Dubai.' },
-  { date: 'Mar 2024', year: '2024', content: 'Attended the UN Commission on the Status of Women.' },
-  { date: 'Jun to Aug 2024', year: '2024', content: 'AI for drug discovery at the Ersilia Open Source Initiative.' },
-  { date: 'Sep 2023', year: '2023', content: 'Attended the UN General Assembly.' },
-  { date: 'Sep 2023', year: '2023', content: 'Started a B.S. in Computer Science at Stanford.' },
-  { date: 'Jun 2023', year: '2023', content: 'Named a Masason Foundation Fellow.' },
-  { date: '2022', year: '2022', content: 'Named a Global Teen Leader by the We Are Family Foundation.' },
-  { date: '2022', year: '2022', content: 'Represented Colombia at the European Girls’ Olympiad in Informatics.' },
+  {
+    date: 'Jan 2026',
+    year: '2026',
+    content: <><Paper href="https://openreview.net/forum?id=B19MBDrvlM">On Fairness of Task Arithmetic</Paper> at ICLR 2026.</>,
+    badge: 'Paper',
+  },
+  { date: 'June to Aug 2025', year: '2025', content: 'Research internship at Microsoft Research.', badge: 'Industry' },
+  { date: 'Jan 2025', year: '2025', content: 'Featured in Mission Magazine, Issue 12.', badge: 'Featured' },
+  { date: 'Jan 2025', year: '2025', content: 'Youth Delegate at the World Economic Forum in Davos.', badge: 'Event' },
+  { date: 'Dec 2024', year: '2024', content: 'Presented AI for respiratory disease detection at Prototypes for Humanity, Dubai.', badge: 'Talk' },
+  {
+    date: 'Dec 2024',
+    year: '2024',
+    content: <><Paper href="https://academic.oup.com/innovateage/article/8/Supplement_1/175/7935562">Daily and Technological Challenges and Needs in Older Ages</Paper>, with Li Fei-Fei and Laura Carstensen, in Innovation in Aging.</>,
+    badge: 'Paper',
+  },
+  { date: 'Jun to Aug 2024', year: '2024', content: 'AI for drug discovery at the Ersilia Open Source Initiative.', badge: 'Research' },
+  { date: 'Mar 2024', year: '2024', content: 'Attended the UN Commission on the Status of Women.', badge: 'Event' },
+  { date: 'Sep 2023', year: '2023', content: 'Attended the UN General Assembly.', badge: 'Event' },
+  { date: 'Sep 2023', year: '2023', content: 'Started a B.S. in Computer Science at Stanford.', badge: 'Education' },
+  { date: 'Jun 2023', year: '2023', content: 'Masason Foundation Fellow.', badge: 'Award' },
+  {
+    date: 'Mar 2023',
+    year: '2023',
+    content: <><Paper href="https://ieeexplore.ieee.org/document/10125536">Txt2Vid-Web</Paper> at the IEEE Data Compression Conference (DCC 2023).</>,
+    badge: 'Paper',
+  },
+  { date: 'Feb 2023', year: '2023', content: <>Wrote <a href="https://girlup.org/voices/artificial-intelligence-a-tool-for-equality" target="_blank" rel="noopener noreferrer" className="link-editorial">Artificial Intelligence: A Tool for Equality</a> for Girl Up, UN Foundation.</>, badge: 'Featured' },
+  { date: 'Dec 2022', year: '2022', content: 'Featured by UN Women as an adolescent leader in the Generation Equality Multi-Stakeholder Leadership Group.', badge: 'Featured' },
+  { date: 'Sep 2022', year: '2022', content: 'Spoke at a Global Teen Leaders session at the UN General Assembly (UNGA77).', badge: 'Talk' },
+  { date: '2022', year: '2022', content: 'Global Teen Leader, We Are Family Foundation.', badge: 'Award' },
+  { date: '2022', year: '2022', content: 'Co-founded Colombia’s team for the European Girls’ Olympiad in Informatics and competed in it.', badge: 'Competition' },
 ]
 
 /**
@@ -192,19 +229,17 @@ export default function News() {
                   <li
                     key={`${item.date}-${idx}`}
                     ref={(el) => itemsRef.current.push(el)}
-                    className="grid grid-cols-[64px_1fr] gap-4 md:grid-cols-[92px_1fr] md:gap-6"
+                    className="grid grid-cols-[84px_1fr] gap-4 md:grid-cols-[124px_1fr] md:gap-6"
                   >
                     <span
-                      className="mono pt-[0.35em] leading-tight"
-                      style={{ color: 'var(--ink-quiet)', fontSize: '0.625rem' }}
+                      className="mono pt-[0.15em] leading-snug"
+                      style={{ color: 'var(--ink-quiet)', fontSize: '0.875rem' }}
                     >
                       {item.date}
                     </span>
                     <p className="text-[14.5px] leading-[1.55] md:text-[15.5px]" style={{ color: 'var(--ink-soft)' }}>
                       {item.badge && (
-                        <span className="mono mr-2" style={{ color: 'var(--accent)' }}>
-                          {item.badge}
-                        </span>
+                        <span className="news-tag mr-2">{item.badge}</span>
                       )}
                       {item.content}
                     </p>

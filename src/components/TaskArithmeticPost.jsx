@@ -1331,9 +1331,12 @@ export default function TaskArithmeticPost() {
           Reference
         </p>
         <p style={{ color: '#2a2a2a', fontSize: '0.92rem', margin: 0, lineHeight: 1.65 }}>
-          Hiroki Naganuma, Kotaro Yoshida, Laura Gomezjurado Gonzalez, Takafumi Horie, Yuji Naraki, Ryotaro Shimizu.{' '}
+          Laura Gomezjurado Gonzalez, Hiroki Naganuma, Kotaro Yoshida, Takafumi Horie, Yuji Naraki, Ryotaro Shimizu.{' '}
           <em>On Fairness of Task Arithmetic: The Role of Task Vectors.</em>{' '}
-          ICLR 2026. arXiv:2505.24262
+          <a href="https://openreview.net/forum?id=B19MBDrvlM" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit' }}>
+            ICLR 2026
+          </a>
+          .
         </p>
       </div>
     </div>

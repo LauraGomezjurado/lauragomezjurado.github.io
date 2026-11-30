@@ -27,6 +27,16 @@ function Thumb({ src, alt, className = '' }) {
 
 const features = [
   {
+    title: 'Mission Magazine · Issue 12: The New Order',
+    organization: 'Mission Magazine',
+    description:
+      'Featured in Mission Magazine Issue 12: The New Order, a celebration of the next generation of leaders tackling the world\'s most urgent challenges.',
+    url: 'https://missionmagazinesubscriptions.org/home',
+    type: 'Publication',
+    image: '/images/featured/mission-magazine.webp',
+    year: '2025',
+  },
+  {
     title: 'WAFF Youth Delegation · Davos 2025',
     organization: 'We Are Family Foundation',
     description:
@@ -37,14 +47,14 @@ const features = [
     year: '2025',
   },
   {
-    title: 'Mission Magazine · Issue 12: The New Order',
-    organization: 'Mission Magazine',
+    title: 'Interview with Hiroki Naganuma on Our Joint Research',
+    organization: 'Nikkei HC Lab',
     description:
-      'Featured in Mission Magazine Issue 12: The New Order, a celebration of the next generation of leaders tackling the world\'s most urgent challenges.',
-    url: 'https://missionmagazinesubscriptions.org/home',
-    type: 'Publication',
-    image: '/images/featured/mission-magazine.webp',
-    year: '2025',
+      'Nikkei HC Lab interviewed Hiroki Naganuma (NVIDIA) and me about the research we started together through the Masason Foundation. The article is in Japanese.',
+    url: 'https://ngc.nikkei.com/hclab/article/DGXZQOLM168G20W6A111C2000000/',
+    type: 'Article',
+    image: '/images/about/iclr-presentation.webp',
+    year: '2026',
   },
   {
     title: 'Prototypes for Humanity',
@@ -57,6 +67,16 @@ const features = [
     year: '2024',
   },
   {
+    title: 'Artificial Intelligence: A Tool for Equality · Girl Up, UN Foundation',
+    organization: 'Girl Up',
+    description:
+      'Featured article discussing how AI can be leveraged as a tool for advancing gender equality and social impact.',
+    url: 'https://girlup.org/voices/artificial-intelligence-a-tool-for-equality',
+    type: 'Article',
+    image: '/images/featured/girlup-article.webp',
+    year: '2023',
+  },
+  {
     title: 'Masason Foundation Fellow',
     organization: 'Masason Foundation',
     description:
@@ -67,27 +87,17 @@ const features = [
     year: '2023',
   },
   {
-    title: 'Artificial Intelligence: A Tool for Equality',
-    organization: 'Girl Up',
-    description:
-      'Featured article discussing how AI can be leveraged as a tool for advancing gender equality and social impact.',
-    url: 'https://girlup.org/voices/artificial-intelligence-a-tool-for-equality',
-    type: 'Article',
-    image: '/images/featured/girlup-article.webp',
-    year: '2024',
-  },
-  {
-    title: 'Adolescent Leaders in Generation Equality',
+    title: 'Adolescent Leaders in UN Women’s Generation Equality',
     organization: 'UN Women',
     description:
       'Recognized as an adolescent leader working to uplift youth voices as a member of the Generation Equality Multi-Stakeholder Leadership Group.',
     url: 'https://forum.generationequality.org/news/meet-kurumuthu-and-laura-adolescent-leaders-working-uplift-youth-voices-members-generation',
     type: 'Feature',
     image: '/images/featured/generation-equality-portrait.webp',
-    year: '2023',
+    year: '2022',
   },
   {
-    title: 'Global Teen Leader 2022',
+    title: 'Global Teen Leader 2022 · We Are Family Foundation',
     organization: 'We Are Family Foundation',
     description:
       'Selected as a Global Teen Leader, recognized for leadership in technology, gender equality, and peace-building initiatives.',
@@ -161,40 +171,26 @@ export default function Featured() {
     return () => ctx.revert()
   }, [])
 
-  // Fewer, larger, irregular. A uniform 3-column grid of equal cards is a
-  // component library, not a page - and it was the most software-looking block
-  // on the site: every tile the same size, each one a 2px-radius rectangle with
-  // a 1px border and its own #efe7da fill, none of which was the page's paper.
-  //
-  // Spans over a 12-column grid: two wide, then one full-bleed, then three
-  // small. The rhythm is the design; the cards themselves are now just photos
-  // laid on the sheet.
-  const SPANS = ['md:col-span-7', 'md:col-span-5', 'md:col-span-12', 'md:col-span-4', 'md:col-span-4', 'md:col-span-4']
-  const shown = features.slice(0, SPANS.length)
+  // One uniform grid: every entry is the same size, in the order listed above.
+  const shown = features
 
   return (
     <section
       ref={sectionRef}
       id="featured"
       data-accent="sienna"
-      className="relative z-10 px-5 py-24 sm:px-8 md:px-12 md:py-32"
+      className="relative z-10 px-5 py-16 sm:px-8 md:px-12 md:py-20"
     >
-      <div className="mx-auto w-full max-w-6xl">
-        <header className="mb-12 md:mb-16">
+      <div className="mx-auto w-full max-w-4xl">
+        <header className="mb-8 md:mb-10">
           <h2 ref={titleRef} className="t-section">
             Featured in
           </h2>
         </header>
 
-        <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-12 md:gap-y-16">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-3">
           {shown.map((feature, index) => (
-            <FeatureCard
-              key={index}
-              feature={feature}
-              span={SPANS[index]}
-              wide={SPANS[index] === 'md:col-span-12'}
-              innerRef={(el) => (itemsRef.current[index] = el)}
-            />
+            <FeatureCard key={feature.url} feature={feature} innerRef={(el) => (itemsRef.current[index] = el)} />
           ))}
         </div>
       </div>
@@ -202,7 +198,7 @@ export default function Featured() {
   )
 }
 
-function FeatureCard({ feature, innerRef, span, wide }) {
+function FeatureCard({ feature, innerRef }) {
   const thumbs =
     feature.images?.length > 0 ? feature.images : feature.image ? [feature.image] : []
 
@@ -212,13 +208,13 @@ function FeatureCard({ feature, innerRef, span, wide }) {
       target="_blank"
       rel="noopener noreferrer"
       ref={innerRef}
-      className={`group relative block ${span}`}
+      className="group relative block"
     >
       {/* No card. The photo sits directly on the sheet - the faint shadow from
           `figure img` in index.css is the only thing holding it there. */}
       <figure
         className="relative w-full overflow-hidden"
-        style={{ aspectRatio: wide ? '21 / 9' : '4 / 3' }}
+        style={{ aspectRatio: '4 / 3' }}
       >
         {thumbs.length === 1 ? (
           <Thumb
@@ -237,19 +233,19 @@ function FeatureCard({ feature, innerRef, span, wide }) {
         )}
       </figure>
 
-      <div className="pt-4">
+      <div className="pt-3">
         <h3
-          className="mb-2 font-normal leading-snug"
+          className="mb-1.5 font-normal leading-snug"
           style={{
             fontFamily: 'var(--font-display)',
             fontVariationSettings: 'var(--display-mid)',
-            fontSize: wide ? 'clamp(1.4rem, 2.4vw, 1.9rem)' : '1.15rem',
+            fontSize: '1rem',
             color: 'var(--ink-strong)',
           }}
         >
           {feature.title}
         </h3>
-        <p className="text-[14px] leading-relaxed" style={{ color: 'var(--ink-quiet)', maxWidth: wide ? '52ch' : 'none' }}>
+        <p className="text-[13px] leading-relaxed" style={{ color: 'var(--ink-quiet)' }}>
           {feature.description}
         </p>
       </div>

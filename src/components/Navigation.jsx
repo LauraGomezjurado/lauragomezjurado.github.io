@@ -12,9 +12,9 @@ export default function Navigation() {
   const navItems = [
     { name: 'Home', href: '/', isHash: false },
     { name: 'About', href: '#about', isHash: true },
-    { name: 'Portfolio', href: '#portfolio', isHash: true },
-    { name: 'News', href: '#news', isHash: true },
+    { name: 'Research', href: '#portfolio', isHash: true },
     { name: 'Featured', href: '#featured', isHash: true },
+    { name: 'News', href: '#news', isHash: true },
     { name: 'Blog', href: '/blog', isHash: false },
   ]
 
@@ -73,8 +73,7 @@ export default function Navigation() {
                 href={item.href}
                 onClick={(e) => handleNavClick(item.href, item.isHash, e)}
               className={`mono ${hoverClass} transition-opacity duration-200`}
-              style={{ color: 'var(--ink)', fontSize: '0.72rem' }}
-              style={{ letterSpacing: '0.15em' }}
+              style={{ color: 'var(--ink)', fontSize: '0.95rem' }}
               >
                 {item.name}
               </a>
@@ -84,8 +83,7 @@ export default function Navigation() {
                 to={item.href}
                 onClick={item.href === '/' ? handleHomeClick : () => setIsMenuOpen(false)}
               className={`mono ${hoverClass} transition-opacity duration-200`}
-              style={{ color: 'var(--ink)', fontSize: '0.72rem' }}
-              style={{ letterSpacing: '0.15em' }}
+              style={{ color: 'var(--ink)', fontSize: '0.95rem' }}
               >
                 {item.name}
               </Link>
@@ -118,8 +116,7 @@ export default function Navigation() {
                 href={item.href}
                 onClick={(e) => handleNavClick(item.href, item.isHash, e)}
                 className={`mono ${hoverClass} transition-opacity duration-200`}
-                style={{ color: 'var(--ink)' }}
-                style={{ letterSpacing: '0.15em' }}
+                style={{ color: 'var(--ink)', fontSize: '1.05rem' }}
               >
                 {item.name}
               </a>
@@ -129,8 +126,7 @@ export default function Navigation() {
                 to={item.href}
                 onClick={item.href === '/' ? handleHomeClick : () => setIsMenuOpen(false)}
                 className={`mono ${hoverClass} transition-opacity duration-200`}
-                style={{ color: 'var(--ink)' }}
-                style={{ letterSpacing: '0.15em' }}
+                style={{ color: 'var(--ink)', fontSize: '1.05rem' }}
               >
                 {item.name}
               </Link>

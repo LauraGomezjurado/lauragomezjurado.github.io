@@ -82,11 +82,12 @@ html {
   --panel-bg:        color-mix(in srgb, var(--paper-recess) 55%, transparent);
   --panel-bg-strong: color-mix(in srgb, var(--paper-recess) 82%, transparent);
 
-  /* Type: Newsreader for headings and text, Fragment Mono for labels, Caveat
-     for margin notes. */
+  /* Type: Newsreader for headings, text and labels, so the whole page is set
+     in one face. Fragment Mono is kept for code only; Caveat for margin notes. */
   --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
   --font-text:    'Newsreader', Georgia, 'Times New Roman', serif;
-  --font-label:   'Fragment Mono', ui-monospace, 'SF Mono', monospace;
+  --font-label:   'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-code:    'Fragment Mono', ui-monospace, 'SF Mono', monospace;
   --font-hand:    'Caveat', 'Bradley Hand', cursive;
 
   /* Headings use Newsreader, the face the blog posts set their titles in, so
@@ -189,14 +190,14 @@ h1, h2, h3, h4 {
   line-height: 1.12;
 }
 
-/* Labels: §-numbers, years, tech lists, bylines. Uppercase and widely tracked
-   is what makes a label read as a label. */
+/* Labels: years, bylines, menu items. Set in the text face in normal case,
+   so labels match the body text; size and colour mark them as labels. */
 .mono,
 .section-index {
   font-family: var(--font-label);
-  font-size: 0.6875rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 0.005em;
+  text-transform: none;
   color: var(--ink-quiet);
 }
 
@@ -212,7 +213,7 @@ h1, h2, h3, h4 {
 }
 
 code, pre, kbd, samp {
-  font-family: var(--font-label);
+  font-family: var(--font-code);
 }
 
 /* ─── Surfaces ──────────────────────────────────────────────────────────────
@@ -580,7 +581,7 @@ section[id] h2 {
   padding: 0.1em 0.35em;
   border-radius: 3px;
   font-size: 0.92em;
-  font-family: var(--font-label);
+  font-family: var(--font-code);
 }
 
 .lead-prose-inner pre {
@@ -824,6 +825,8 @@ section[id] {
   position: relative;
   will-change: opacity, transform;
 }
+/* About and Research size to their content. */
+section#about, section#portfolio { min-height: 0; }
 
 /* Mobile: relax the min-height and tighten reading rhythm so sections don't
    feel like cathedrals on a 6" screen. */
@@ -857,4 +860,89 @@ section[id] {
 section[id] + .section-divider {
   margin-top: -1px;
   margin-bottom: 0;
+}
+
+/* ---- Research list (publication style) ---------------------------------- */
+.research-entry {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem 1.75rem;
+}
+@media (min-width: 768px) {
+  .research-entry { grid-template-columns: 9.5rem minmax(0, 1fr); }
+}
+.research-thumb { display: none; }
+@media (min-width: 768px) {
+  .research-thumb { display: block; padding-top: 0.2rem; }
+  .research-thumb img { width: 100%; aspect-ratio: 3 / 2; object-fit: contain; }
+}
+.research-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.12rem, 1.6vw, 1.3rem);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink-strong);
+  margin-bottom: 0.3rem;
+}
+.research-authors {
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink-quiet);
+  margin-bottom: 0.15rem;
+}
+.research-venue {
+  font-size: 14px;
+  font-style: italic;
+  color: var(--accent-quiet, var(--accent));
+  margin-bottom: 0.5rem;
+}
+.research-summary {
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 40rem;
+}
+.research-foot {
+  margin-top: 0.55rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 1.25rem;
+  font-size: 13.5px;
+}
+.research-tags { display: inline-flex; flex-wrap: wrap; gap: 0.35rem; }
+.research-tags button,
+.research-filter button {
+  font-family: var(--font-label);
+  font-size: 0.8rem;
+  letter-spacing: 0;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  color: color-mix(in srgb, var(--accent) 85%, var(--ink));
+  background: transparent;
+  transition: background-color 0.2s, color 0.2s;
+}
+.research-tags button:hover,
+.research-filter button:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.research-tags button.is-on,
+.research-filter button.is-on { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+.research-filter { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.research-filter button { --accent: var(--ink-quiet); }
+.research-filter button.is-on { --accent: var(--ink); }
+.research-filter button.research-more { border-color: transparent; text-decoration: underline; text-underline-offset: 3px; }
+
+/* News tags: one category per line, drawn as a pill like the research tags so
+   it reads as a label and not as part of the sentence. */
+.news-tag {
+  display: inline-block;
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  line-height: 1;
+  padding: 0.22rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  color: color-mix(in srgb, var(--accent) 85%, var(--ink));
+  vertical-align: 0.08em;
 }
