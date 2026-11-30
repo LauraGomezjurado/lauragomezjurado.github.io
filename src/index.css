@@ -82,16 +82,18 @@ html {
   --panel-bg:        color-mix(in srgb, var(--paper-recess) 55%, transparent);
   --panel-bg-strong: color-mix(in srgb, var(--paper-recess) 82%, transparent);
 
-  /* Type: Newsreader for headings, text and labels, so the whole page is set
-     in one face. Fragment Mono is kept for code only; Caveat for margin notes. */
-  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
-  --font-text:    'Newsreader', Georgia, 'Times New Roman', serif;
-  --font-label:   'Newsreader', Georgia, 'Times New Roman', serif;
+  /* Type: Karla for headings, text and labels, so the whole page is set in
+     one face. Laura chose it on 2026-11-30 over Newsreader, which read as the
+     serif every AI-built site uses. Fragment Mono is kept for code only;
+     Caveat for margin notes. */
+  --font-display: 'Karla', system-ui, -apple-system, sans-serif;
+  --font-text:    'Karla', system-ui, -apple-system, sans-serif;
+  --font-label:   'Karla', system-ui, -apple-system, sans-serif;
   --font-code:    'Fragment Mono', ui-monospace, 'SF Mono', monospace;
   --font-hand:    'Caveat', 'Bradley Hand', cursive;
 
-  /* Headings use Newsreader, the face the blog posts set their titles in, so
-     the home page and the posts share one serif. */
+  /* Optical-size settings left over from Newsreader. Karla has no opsz axis,
+     so these have no effect; kept so a face with one can use them. */
   --display-soft: 'opsz' 36;
   --display-mid:  'opsz' 24;
 }

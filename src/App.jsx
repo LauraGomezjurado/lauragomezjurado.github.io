@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route, useLocation, useNavigate } from 'react-router-dom'
+import { BrowserRouter as Router, Routes, Route, useLocation, useNavigate, Navigate } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useEffect, useRef, lazy, Suspense } from 'react'
 import Navigation from './components/Navigation'
@@ -6,11 +6,10 @@ import Home from './components/Home'
 import { PaperGround, PaperGrain } from './components/PaperBackground'
 import './App.css'
 
-// Blog/Portfolio routes pull in heavy deps (KaTeX, react-markdown, the long
+// Blog routes pull in heavy deps (KaTeX, react-markdown, the long
 // BlogPost). Lazy-load them so visiting "/" never downloads that code.
 const Blog = lazy(() => import('./components/Blog'))
 const BlogPost = lazy(() => import('./components/BlogPost'))
-const PortfolioPage = lazy(() => import('./components/PortfolioPage'))
 
 /** React Router keeps document scroll position across routes; reset so `/` always starts at the hero. */
 function ScrollToTop() {
@@ -78,16 +77,8 @@ function AnimatedRoutes() {
             <BlogPost />
           </motion.div>
         } />
-        <Route path="/portfolio" element={
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
-            transition={{ duration: 0.4, ease: [0.4, 0, 0.2, 1] }}
-          >
-            <PortfolioPage />
-          </motion.div>
-        } />
+        {/* The old project page is gone; its list now lives in Research on the home page. */}
+        <Route path="/portfolio" element={<Navigate to="/#portfolio" replace />} />
       </Routes>
      </Suspense>
     </AnimatePresence>
