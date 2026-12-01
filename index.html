@@ -5,6 +5,10 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- The hero painting is the first thing on screen. Start fetching it with the
+         HTML, before the script that renders the <img> has run. -->
+    <link rel="preload" as="image" fetchpriority="high" href="/images/art/hero-attractor.webp"
+          imagesrcset="/images/small/art/hero-attractor.webp 1400w, /images/art/hero-attractor.webp 2400w" imagesizes="100vw" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Laura Gomezjurado Gonzalez - AI Researcher & Global Governance Advocate. Research on interpretability, fairness, and reliability of large models." />
     <title>Laura Gomezjurado Gonzalez - AI research</title>
@@ -87,10 +91,10 @@
         min-height: 100vh;
       }
     </style>
-    <script type="module" crossorigin src="/assets/index-BSxMp1Kz.js"></script>
+    <script type="module" crossorigin src="/assets/index-BOBBOixW.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-B_-rCw3m.js">
     <link rel="modulepreload" crossorigin href="/assets/motion-Ceyu3T3k.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CJ5b6msm.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-CbnuMl0W.css">
   </head>
   <body>
     <div id="root"></div>
