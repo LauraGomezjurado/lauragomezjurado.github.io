@@ -19,7 +19,7 @@ function SectionHeading({ number, title }) {
     <div style={{ marginTop: '3.5rem', marginBottom: '1.25rem' }}>
       <hr style={{ border: 0, borderTop: '1px solid #D9D8D4', marginBottom: '1.5rem' }} />
       <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.85rem' }}>
-        <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: '0.78rem', color: '#93949A', letterSpacing: '0.1em' }}>
+        <span style={{ fontFamily: "'Karla', system-ui, sans-serif", fontSize: '0.78rem', color: '#93949A', letterSpacing: '0.1em' }}>
           §{number.toString().padStart(2, '0')}
         </span>
         <h2 style={{ fontSize: '1.4rem', fontWeight: 500, color: '#1a1a1a', letterSpacing: '-0.005em', lineHeight: 1.3, margin: 0 }}>
@@ -114,7 +114,7 @@ function FigureRow({ items, caption }) {
             />
             {it.subcaption && (
               <div style={{
-                fontFamily: "'JetBrains Mono', monospace",
+                fontFamily: "'Karla', system-ui, sans-serif",
                 fontSize: '0.72rem',
                 color: '#93949A',
                 letterSpacing: '0.05em',
@@ -144,7 +144,7 @@ function FigureRow({ items, caption }) {
 }
 
 // ─── Algorithm box ────────────────────────────────────────────────────────────
-const ALG_MONO = "'JetBrains Mono', ui-monospace, monospace"
+const ALG_MONO = "var(--font-code)"
 
 function AlgRow({ n, code, note, highlight }) {
   return (
@@ -182,7 +182,7 @@ function AlgorithmBox() {
       background: '#FDFCFA'
     }}>
       <div style={{
-        fontFamily: "'JetBrains Mono', monospace",
+        fontFamily: "'Karla', system-ui, sans-serif",
         fontSize: '0.72rem',
         color: '#93949A',
         letterSpacing: '0.1em',
@@ -204,7 +204,7 @@ function AlgorithmBox() {
       <AlgRow n="6" code="X_{t+1} ← X_t − η · D̂_t" note="parameter step" />
       <AlgRow n="7" code="R_{t+1} ← β · (M_t − U_t (U_tᵀ M_t))" note="error feedback" />
       <div style={{
-        fontFamily: "'JetBrains Mono', monospace",
+        fontFamily: "'Karla', system-ui, sans-serif",
         fontSize: '0.72rem',
         color: '#93949A',
         marginTop: '0.6rem',
@@ -230,7 +230,7 @@ function GeometryCard({ title, formula, lines, accent }) {
       background: '#FDFCFA'
     }}>
       <div style={{
-        fontFamily: "'JetBrains Mono', monospace",
+        fontFamily: "'Karla', system-ui, sans-serif",
         fontSize: '0.72rem',
         letterSpacing: '0.1em',
         textTransform: 'uppercase',
@@ -330,7 +330,7 @@ function SpectrumPanel() {
   return (
     <figure style={{ margin: '2.25rem 0' }}>
       <div style={{
-        fontFamily: "'JetBrains Mono', monospace",
+        fontFamily: "'Karla', system-ui, sans-serif",
         fontSize: '0.7rem',
         color: '#93949A',
         letterSpacing: '0.1em',
@@ -348,14 +348,14 @@ function SpectrumPanel() {
             <g key={v}>
               <line x1={x} y1={top - 6} x2={x} y2={top + 3 * rowH + 6} stroke="#ececec" strokeWidth="1" />
               <text x={x} y={top + 3 * rowH + 20} fontSize="9" fill="#93949A"
-                    fontFamily="'JetBrains Mono', monospace" textAnchor="middle">
+                    fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">
                 {v}
               </text>
             </g>
           )
         })}
         <text x={barAreaX + barAreaW / 2} y={H - 6} fontSize="9.5" fill="#5b5b5b"
-              fontFamily="'Inter', sans-serif" textAnchor="middle">
+              fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">
           singular value
         </text>
 
@@ -366,11 +366,11 @@ function SpectrumPanel() {
             <g key={row.label}>
               {/* Row label */}
               <text x={labelW} y={yCenter + 4} fontSize="12" fontWeight="500"
-                    fill="#1a1a1a" fontFamily="'Inter', sans-serif" textAnchor="end">
+                    fill="#1a1a1a" fontFamily="'Karla', system-ui, sans-serif" textAnchor="end">
                 {row.label}
               </text>
               <text x={labelW} y={yCenter + 18} fontSize="9.5"
-                    fill="#93949A" fontFamily="'JetBrains Mono', monospace" textAnchor="end">
+                    fill="#93949A" fontFamily="'Karla', system-ui, sans-serif" textAnchor="end">
                 σ = ({row.sigmas[0].toFixed(2)}, {row.sigmas[1].toFixed(2)})
               </text>
 
@@ -397,7 +397,7 @@ function SpectrumPanel() {
 
               {/* Summary on the right */}
               <text x={W - 8} y={yCenter + 4} fontSize="10"
-                    fill={row.color} fontFamily="'Inter', sans-serif" textAnchor="end" fontStyle="italic">
+                    fill={row.color} fontFamily="'Karla', system-ui, sans-serif" textAnchor="end" fontStyle="italic">
                 {row.summary}
               </text>
             </g>
@@ -430,7 +430,7 @@ const P = ({ children }) => (
 const Em = ({ children }) => <em style={{ fontStyle: 'italic', color: '#2a2a2a' }}>{children}</em>
 const Strong = ({ children }) => <strong style={{ color: '#1a1a1a', fontWeight: 600 }}>{children}</strong>
 const InlineCode = ({ children }) => (
-  <code style={{ background: '#F2F1ED', color: '#5b3a8a', padding: '0.1em 0.35em', borderRadius: '3px', fontSize: '0.92em', fontFamily: "'JetBrains Mono', monospace" }}>
+  <code style={{ background: '#F2F1ED', color: '#5b3a8a', padding: '0.1em 0.35em', borderRadius: '3px', fontSize: '0.92em', fontFamily: "var(--font-code)" }}>
     {children}
   </code>
 )
@@ -445,7 +445,7 @@ const ExtLink = ({ href, children }) => (
 export default function OrthDionPost() {
   return (
     <div style={{
-      fontFamily: "'Inter', 'Helvetica Neue', Arial, sans-serif",
+      fontFamily: "'Karla', system-ui, sans-serif",
       margin: '0 auto',
       color: '#1a1a1a'
     }}>
@@ -997,7 +997,7 @@ export default function OrthDionPost() {
       {/* ── Reference ─────────────────────────────────────────────────────── */}
       <hr style={{ border: 0, borderTop: '1px solid #D9D8D4', margin: '3rem 0 1.5rem' }} />
       <div style={{ marginTop: '1.5rem' }}>
-        <p style={{ color: '#93949A', fontSize: '0.78rem', fontFamily: "'JetBrains Mono', monospace", marginBottom: '0.5rem', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+        <p style={{ color: '#93949A', fontSize: '0.78rem', fontFamily: "'Karla', system-ui, sans-serif", marginBottom: '0.5rem', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
           Reference
         </p>
         <p style={{ color: '#2a2a2a', fontSize: '0.92rem', margin: 0, lineHeight: 1.65 }}>
@@ -1008,7 +1008,7 @@ export default function OrthDionPost() {
         </p>
         <div style={{
           marginTop: '1.25rem',
-          fontFamily: "'JetBrains Mono', monospace",
+          fontFamily: "'Karla', system-ui, sans-serif",
           fontSize: '0.78rem',
           color: '#3a3a3a',
           background: '#FDFCFA',

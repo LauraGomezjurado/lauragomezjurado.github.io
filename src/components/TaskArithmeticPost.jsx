@@ -20,7 +20,7 @@ function SectionHeading({ number, title }) {
     <div style={{ marginTop: '3.5rem', marginBottom: '1.25rem' }}>
       <hr style={{ border: 0, borderTop: '1px solid #D9D8D4', marginBottom: '1.5rem' }} />
       <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.85rem' }}>
-        <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: '0.78rem', color: '#93949A', letterSpacing: '0.1em' }}>
+        <span style={{ fontFamily: "'Karla', system-ui, sans-serif", fontSize: '0.78rem', color: '#93949A', letterSpacing: '0.1em' }}>
           §{number.toString().padStart(2, '0')}
         </span>
         <h2 style={{ fontSize: '1.4rem', fontWeight: 500, color: '#1a1a1a', letterSpacing: '-0.005em', lineHeight: 1.3, margin: 0 }}>
@@ -93,7 +93,7 @@ function Slider({ label, value, min, max, step, onChange, color = '#a78bfa', for
     <div style={{ marginBottom: '1rem' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.4rem' }}>
         <label style={{ color: '#c4b5d4', fontSize: '0.82rem', letterSpacing: '0.04em' }}>{label}</label>
-        <span style={{ color: color, fontSize: '0.9rem', fontFamily: 'monospace', fontWeight: 600 }}>
+        <span style={{ color: color, fontSize: '0.9rem', fontFamily: "'Karla', system-ui, sans-serif", fontWeight: 600 }}>
           {formatValue ? formatValue(value) : value.toFixed(2)}
         </span>
       </div>
@@ -142,7 +142,7 @@ function Toggle({ label, active, onClick, color }) {
         fontSize: '0.82rem',
         cursor: 'pointer',
         transition: 'all 0.2s',
-        fontFamily: 'monospace',
+        fontFamily: "'Karla', system-ui, sans-serif",
         letterSpacing: '0.02em'
       }}
     >
@@ -202,13 +202,13 @@ function WeightSpaceWidget() {
           {gridLines}
 
           {/* Axis labels */}
-          <text x={W - 12} y={cy + 4} fill="#3d2a55" fontSize="11" fontFamily="monospace">w₁</text>
-          <text x={cx + 4} y={14} fill="#3d2a55" fontSize="11" fontFamily="monospace">w₂</text>
+          <text x={W - 12} y={cy + 4} fill="#3d2a55" fontSize="11" fontFamily="'Karla', system-ui, sans-serif">w₁</text>
+          <text x={cx + 4} y={14} fill="#3d2a55" fontSize="11" fontFamily="'Karla', system-ui, sans-serif">w₂</text>
 
           {/* Vector 1: full extent (ghost) */}
           <line x1={cx} y1={cy} x2={cx + v1.x} y2={cy + v1.y} stroke="#4c1d95" strokeWidth="1.5" strokeDasharray="5,4" />
           <path d={arrowHead(cx, cy, cx + v1.x, cy + v1.y, '#4c1d95', 7)} stroke="#4c1d95" strokeWidth="1.5" fill="none" />
-          <text x={cx + v1.x + 6} y={cy + v1.y - 4} fill="#6d28d9" fontSize="11" fontFamily="monospace">Δθ₁</text>
+          <text x={cx + v1.x + 6} y={cy + v1.y - 4} fill="#6d28d9" fontSize="11" fontFamily="'Karla', system-ui, sans-serif">Δθ₁</text>
 
           {/* Vector 2 full extent (ghost) if enabled */}
           {showSecondVector && (
@@ -217,7 +217,7 @@ function WeightSpaceWidget() {
                 stroke="#78350f" strokeWidth="1.5" strokeDasharray="5,4" />
               <path d={arrowHead(editedX, editedY, editedX + v2.x, editedY + v2.y, '#78350f', 7)}
                 stroke="#78350f" strokeWidth="1.5" fill="none" />
-              <text x={editedX + v2.x + 6} y={editedY + v2.y + 4} fill="#d97706" fontSize="11" fontFamily="monospace">Δθ₂</text>
+              <text x={editedX + v2.x + 6} y={editedY + v2.y + 4} fill="#d97706" fontSize="11" fontFamily="'Karla', system-ui, sans-serif">Δθ₂</text>
             </>
           )}
 
@@ -245,7 +245,7 @@ function WeightSpaceWidget() {
           {/* Base model point */}
           <circle cx={cx} cy={cy} r={8} fill="#1e0a3c" stroke="#6d28d9" strokeWidth="2" />
           <circle cx={cx} cy={cy} r={3} fill="#a78bfa" />
-          <text x={cx - 8} y={cy + 20} fill="#a78bfa" fontSize="11" fontFamily="monospace" textAnchor="middle">θ₀</text>
+          <text x={cx - 8} y={cy + 20} fill="#a78bfa" fontSize="11" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">θ₀</text>
 
           {/* Edited model point (along v1) */}
           <motion.circle
@@ -261,7 +261,7 @@ function WeightSpaceWidget() {
           />
           {!showSecondVector && (
             <motion.text
-              x={editedX + 10} y={editedY - 4} fill="#c084fc" fontSize="11" fontFamily="monospace"
+              x={editedX + 10} y={editedY - 4} fill="#c084fc" fontSize="11" fontFamily="'Karla', system-ui, sans-serif"
               animate={{ x: editedX + 10, y: editedY - 4 }}
               transition={{ type: 'spring', stiffness: 200, damping: 20 }}
             >
@@ -284,7 +284,7 @@ function WeightSpaceWidget() {
                 transition={{ type: 'spring', stiffness: 200, damping: 20 }}
               />
               <motion.text
-                x={mergedX + 10} y={mergedY - 4} fill="#34d399" fontSize="11" fontFamily="monospace"
+                x={mergedX + 10} y={mergedY - 4} fill="#34d399" fontSize="11" fontFamily="'Karla', system-ui, sans-serif"
                 animate={{ x: mergedX + 10, y: mergedY - 4 }}
                 transition={{ type: 'spring', stiffness: 200, damping: 20 }}
               >
@@ -295,18 +295,18 @@ function WeightSpaceWidget() {
 
           {/* Legend */}
           <circle cx={14} cy={H - 70} r={5} fill="#a78bfa" />
-          <text x={24} y={H - 66} fill="#9b8ea8" fontSize="10" fontFamily="monospace">base model θ₀</text>
+          <text x={24} y={H - 66} fill="#9b8ea8" fontSize="10" fontFamily="'Karla', system-ui, sans-serif">base model θ₀</text>
           <circle cx={14} cy={H - 52} r={5} fill="#c084fc" />
-          <text x={24} y={H - 48} fill="#9b8ea8" fontSize="10" fontFamily="monospace">θ₀ + λΔθ₁</text>
+          <text x={24} y={H - 48} fill="#9b8ea8" fontSize="10" fontFamily="'Karla', system-ui, sans-serif">θ₀ + λΔθ₁</text>
           {showSecondVector && (
             <>
               <circle cx={14} cy={H - 34} r={5} fill="#34d399" />
-              <text x={24} y={H - 30} fill="#9b8ea8" fontSize="10" fontFamily="monospace">merged model</text>
+              <text x={24} y={H - 30} fill="#9b8ea8" fontSize="10" fontFamily="'Karla', system-ui, sans-serif">merged model</text>
             </>
           )}
 
           {/* Lambda annotation */}
-          <text x={W - 10} y={H - 10} fill="#3d2a55" fontSize="10" fontFamily="monospace" textAnchor="end">
+          <text x={W - 10} y={H - 10} fill="#3d2a55" fontSize="10" fontFamily="'Karla', system-ui, sans-serif" textAnchor="end">
             λ = {lambda.toFixed(2)}{showSecondVector ? `, λ₂ = ${lambda2.toFixed(2)}` : ''}
           </text>
         </svg>
@@ -408,7 +408,7 @@ function MergingPlayground() {
               <g key={v.id}>
                 <line x1={cx} y1={cy} x2={end.x} y2={end.y} stroke={v.color} strokeWidth="2.5" />
                 <path d={arrowHead(cx, cy, end.x, end.y)} stroke={v.color} strokeWidth="2" fill="none" />
-                <text x={end.x + 5} y={end.y - 4} fill={v.color} fontSize="10" fontFamily="monospace">
+                <text x={end.x + 5} y={end.y - 4} fill={v.color} fontSize="10" fontFamily="'Karla', system-ui, sans-serif">
                   {v.label.split(':')[1].trim()}
                 </text>
               </g>
@@ -426,7 +426,7 @@ function MergingPlayground() {
           {/* Base model */}
           <circle cx={cx} cy={cy} r={8} fill="#1e0a3c" stroke="#6d28d9" strokeWidth="2" />
           <circle cx={cx} cy={cy} r={3} fill="#a78bfa" />
-          <text x={cx} y={cy + 20} fill="#a78bfa" fontSize="11" fontFamily="monospace" textAnchor="middle">θ₀</text>
+          <text x={cx} y={cy + 20} fill="#a78bfa" fontSize="11" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">θ₀</text>
 
           {/* Merged point */}
           <motion.g animate={{ opacity: 1 }}>
@@ -442,7 +442,7 @@ function MergingPlayground() {
               transition={{ type: 'spring', stiffness: 150, damping: 16 }}
             />
             <motion.text
-              x={mx} y={my - 16} fill="#93c5fd" fontSize="11" fontFamily="monospace" textAnchor="middle"
+              x={mx} y={my - 16} fill="#93c5fd" fontSize="11" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle"
               animate={{ x: mx, y: my - 16 }}
               transition={{ type: 'spring', stiffness: 150, damping: 16 }}
             >
@@ -451,7 +451,7 @@ function MergingPlayground() {
           </motion.g>
 
           {/* Distance from base */}
-          <text x={W - 8} y={H - 10} fill="#3d2a55" fontSize="10" fontFamily="monospace" textAnchor="end">
+          <text x={W - 8} y={H - 10} fill="#3d2a55" fontSize="10" fontFamily="'Karla', system-ui, sans-serif" textAnchor="end">
             |Δ| = {Math.sqrt((mx - cx) ** 2 + (my - cy) ** 2).toFixed(1)} units
           </text>
         </svg>
@@ -547,25 +547,25 @@ function TradeoffFrontier() {
           {/* Axis tick labels */}
           {accTicks.map(a => {
             const x = pad.left + ((a - accMin) / (accMax - accMin)) * plotW
-            return <text key={a} x={x} y={H - 8} fill="#4a3660" fontSize="9" fontFamily="monospace" textAnchor="middle">{a.toFixed(2)}</text>
+            return <text key={a} x={x} y={H - 8} fill="#4a3660" fontSize="9" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">{a.toFixed(2)}</text>
           })}
           {dpdTicks.map(d => {
             const y = pad.top + (1 - (d - dpdMin) / (dpdMax - dpdMin)) * plotH
-            return <text key={d} x={pad.left - 4} y={y + 3} fill="#4a3660" fontSize="9" fontFamily="monospace" textAnchor="end">{d.toFixed(2)}</text>
+            return <text key={d} x={pad.left - 4} y={y + 3} fill="#4a3660" fontSize="9" fontFamily="'Karla', system-ui, sans-serif" textAnchor="end">{d.toFixed(2)}</text>
           })}
 
           {/* Axis labels */}
-          <text x={pad.left + plotW / 2} y={H - 0} fill="#6d5a7a" fontSize="10" fontFamily="monospace" textAnchor="middle">Macro Accuracy →</text>
-          <text x={10} y={pad.top + plotH / 2} fill="#6d5a7a" fontSize="10" fontFamily="monospace" textAnchor="middle"
+          <text x={pad.left + plotW / 2} y={H - 0} fill="#6d5a7a" fontSize="10" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">Macro Accuracy →</text>
+          <text x={10} y={pad.top + plotH / 2} fill="#6d5a7a" fontSize="10" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle"
             transform={`rotate(-90, 10, ${pad.top + plotH / 2})`}>Disparity (DPD) ↓</text>
 
           {/* FFT baseline */}
           <circle cx={fftPt.x} cy={fftPt.y} r={6} fill="#1a1a3e" stroke="#60a5fa" strokeWidth="1.5" />
-          <text x={fftPt.x + 8} y={fftPt.y - 4} fill="#60a5fa" fontSize="9" fontFamily="monospace">FFT</text>
+          <text x={fftPt.x + 8} y={fftPt.y - 4} fill="#60a5fa" fontSize="9" fontFamily="'Karla', system-ui, sans-serif">FFT</text>
 
           {/* LoRA baseline */}
           <circle cx={loraPt.x} cy={loraPt.y} r={6} fill="#1a1a3e" stroke="#f472b6" strokeWidth="1.5" />
-          <text x={loraPt.x + 8} y={loraPt.y + 4} fill="#f472b6" fontSize="9" fontFamily="monospace">LoRA</text>
+          <text x={loraPt.x + 8} y={loraPt.y + 4} fill="#f472b6" fontSize="9" fontFamily="'Karla', system-ui, sans-serif">LoRA</text>
 
           {/* Task arithmetic frontier path */}
           <path d={pathD} stroke={dataset === 'gender' ? '#7c3aed' : '#d97706'} strokeWidth="2"
@@ -578,7 +578,7 @@ function TradeoffFrontier() {
             return (
               <g key={l}>
                 <circle cx={pt.x} cy={pt.y} r={4} fill={dataset === 'gender' ? '#4c1d95' : '#78350f'} stroke={dataset === 'gender' ? '#a78bfa' : '#fbbf24'} strokeWidth="1" />
-                <text x={pt.x + (l === 0 ? 6 : 6)} y={pt.y - 6} fill={dataset === 'gender' ? '#8b5cf6' : '#f59e0b'} fontSize="9" fontFamily="monospace">
+                <text x={pt.x + (l === 0 ? 6 : 6)} y={pt.y - 6} fill={dataset === 'gender' ? '#8b5cf6' : '#f59e0b'} fontSize="9" fontFamily="'Karla', system-ui, sans-serif">
                   λ={l}
                 </text>
               </g>
@@ -603,7 +603,7 @@ function TradeoffFrontier() {
           <motion.text
             x={currentPt.x + 12} y={currentPt.y - 6}
             fill={dataset === 'gender' ? '#c084fc' : '#fbbf24'}
-            fontSize="10" fontFamily="monospace"
+            fontSize="10" fontFamily="'Karla', system-ui, sans-serif"
             animate={{ x: currentPt.x + 12, y: currentPt.y - 6 }}
             transition={{ type: 'spring', stiffness: 250, damping: 22 }}
           >
@@ -611,7 +611,7 @@ function TradeoffFrontier() {
           </motion.text>
 
           {/* "Better" region annotation */}
-          <text x={pad.left + plotW - 4} y={pad.top + 14} fill="#2a4a2a" fontSize="9" fontFamily="monospace" textAnchor="end">
+          <text x={pad.left + plotW - 4} y={pad.top + 14} fill="#2a4a2a" fontSize="9" fontFamily="'Karla', system-ui, sans-serif" textAnchor="end">
             ↙ better (high acc, low disparity)
           </text>
         </svg>
@@ -710,7 +710,7 @@ function SubgroupVectorExplainer() {
                 <path d={arrowHead(cx, cy, end.x, end.y)} stroke={g.color} strokeWidth="2" fill="none" />
                 {/* Label */}
                 <text x={end.x + (end.x > cx ? 5 : -5)} y={end.y + (end.y > cy ? 14 : -5)}
-                  fill={g.color} fontSize="10" fontFamily="monospace"
+                  fill={g.color} fontSize="10" fontFamily="'Karla', system-ui, sans-serif"
                   textAnchor={end.x > cx ? 'start' : 'end'}>
                   {g.label}
                 </text>
@@ -718,7 +718,7 @@ function SubgroupVectorExplainer() {
                 {isActive && (
                   <text x={end.x + (end.x > cx ? 5 : -5)} y={end.y + (end.y > cy ? 26 : -17)}
                     fill={g.fairnessEffect < 0 ? '#34d399' : '#f87171'}
-                    fontSize="8.5" fontFamily="monospace"
+                    fontSize="8.5" fontFamily="'Karla', system-ui, sans-serif"
                     textAnchor={end.x > cx ? 'start' : 'end'}>
                     {g.fairnessEffect < 0 ? '↓DPD' : '↑DPD'}
                   </text>
@@ -730,15 +730,15 @@ function SubgroupVectorExplainer() {
           {/* SFT base point */}
           <circle cx={cx} cy={cy} r={8} fill="#1e0a3c" stroke="#6d28d9" strokeWidth="2" />
           <circle cx={cx} cy={cy} r={3} fill="#a78bfa" />
-          <text x={cx} y={cy + 20} fill="#a78bfa" fontSize="11" fontFamily="monospace" textAnchor="middle">θ_SFT</text>
+          <text x={cx} y={cy + 20} fill="#a78bfa" fontSize="11" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">θ_SFT</text>
 
           {/* Net effect panel */}
           <rect x={W - 180} y={10} width={165} height={65} rx={6} fill="#0d0620" stroke="#2a1540" strokeWidth="1" />
-          <text x={W - 98} y={28} fill="#6d5a7a" fontSize="9" fontFamily="monospace" textAnchor="middle">Net fairness effect</text>
-          <text x={W - 98} y={46} fill={netBarColor} fontSize="13" fontFamily="monospace" textAnchor="middle" fontWeight="600">
+          <text x={W - 98} y={28} fill="#6d5a7a" fontSize="9" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">Net fairness effect</text>
+          <text x={W - 98} y={46} fill={netBarColor} fontSize="13" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle" fontWeight="600">
             {currentGroups.some(g => active[g.id]) ? netBarLabel : 'N/A'}
           </text>
-          <text x={W - 98} y={64} fill="#4a3660" fontSize="8.5" fontFamily="monospace" textAnchor="middle">
+          <text x={W - 98} y={64} fill="#4a3660" fontSize="8.5" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">
             {currentGroups.filter(g => active[g.id]).length} group(s) active
           </text>
         </svg>
@@ -750,7 +750,7 @@ function SubgroupVectorExplainer() {
           {currentGroups.filter(g => active[g.id]).map(g => (
             <div key={g.id} style={{ display: 'flex', gap: '0.5rem', alignItems: 'center' }}>
               <span style={{ width: '10px', height: '10px', borderRadius: '50%', background: g.color, flexShrink: 0 }} />
-              <span style={{ color: '#7c6b8a', fontSize: '0.78rem', fontFamily: 'monospace' }}>
+              <span style={{ color: '#7c6b8a', fontSize: '0.78rem', fontFamily: "'Karla', system-ui, sans-serif" }}>
                 {g.label}: {g.note}
               </span>
             </div>
@@ -817,8 +817,8 @@ function BoundIntuitionWidget() {
       {/* Bound visualization */}
       <div style={{ margin: '1.25rem 0' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.4rem' }}>
-          <span style={{ color: '#9b8ea8', fontSize: '0.82rem', fontFamily: 'monospace' }}>Disparity bound</span>
-          <span style={{ color: boundColor, fontSize: '1rem', fontFamily: 'monospace', fontWeight: 600 }}>
+          <span style={{ color: '#9b8ea8', fontSize: '0.82rem', fontFamily: "'Karla', system-ui, sans-serif" }}>Disparity bound</span>
+          <span style={{ color: boundColor, fontSize: '1rem', fontFamily: "'Karla', system-ui, sans-serif", fontWeight: 600 }}>
             ≤ {bound.toFixed(3)}
           </span>
         </div>
@@ -832,8 +832,8 @@ function BoundIntuitionWidget() {
           <div style={{ position: 'absolute', left: '0%', top: 0, bottom: 0, width: '2px', background: '#34d399', opacity: 0.8 }} />
         </div>
         <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: '0.25rem' }}>
-          <span style={{ color: '#34d399', fontSize: '0.7rem', fontFamily: 'monospace' }}>0 (perfectly balanced)</span>
-          <span style={{ color: '#6d5a7a', fontSize: '0.7rem', fontFamily: 'monospace' }}>max</span>
+          <span style={{ color: '#34d399', fontSize: '0.7rem', fontFamily: "'Karla', system-ui, sans-serif" }}>0 (perfectly balanced)</span>
+          <span style={{ color: '#6d5a7a', fontSize: '0.7rem', fontFamily: "'Karla', system-ui, sans-serif" }}>max</span>
         </div>
       </div>
 
@@ -856,8 +856,8 @@ function BoundIntuitionWidget() {
                   animate={{ y: barY, height: barH }}
                   transition={{ type: 'spring', stiffness: 200, damping: 20 }}
                 />
-                <text x={x + 40} y={170} fill="#6d5a7a" fontSize="9" fontFamily="monospace" textAnchor="middle">{label}</text>
-                <text x={x + 40} y={barY - 6} fill={colors[i]} fontSize="10" fontFamily="monospace" textAnchor="middle">
+                <text x={x + 40} y={170} fill="#6d5a7a" fontSize="9" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">{label}</text>
+                <text x={x + 40} y={barY - 6} fill={colors[i]} fontSize="10" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">
                   {values[i].toFixed(2)}
                 </text>
               </g>
@@ -865,21 +865,21 @@ function BoundIntuitionWidget() {
           })}
 
           {/* × symbols between bars */}
-          <text x={120 + 40} y={95} fill="#4a3660" fontSize="18" fontFamily="monospace" textAnchor="middle">×</text>
-          <text x={120 + 40 + 145} y={95} fill="#4a3660" fontSize="18" fontFamily="monospace" textAnchor="middle">×</text>
+          <text x={120 + 40} y={95} fill="#4a3660" fontSize="18" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">×</text>
+          <text x={120 + 40 + 145} y={95} fill="#4a3660" fontSize="18" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">×</text>
 
           {/* Result arrow */}
           <line x1={405} y1={95} x2={450} y2={95} stroke="#e2d4f7" strokeWidth="1.5" />
           <path d="M446,91 L452,95 L446,99" stroke="#e2d4f7" strokeWidth="1.5" fill="none" />
-          <text x={458} y={86} fill={boundColor} fontSize="10" fontFamily="monospace" textAnchor="middle">bound</text>
-          <text x={458} y={100} fill={boundColor} fontSize="12" fontFamily="monospace" textAnchor="middle" fontWeight="700">
+          <text x={458} y={86} fill={boundColor} fontSize="10" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">bound</text>
+          <text x={458} y={100} fill={boundColor} fontSize="12" fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle" fontWeight="700">
             {bound.toFixed(3)}
           </text>
 
           {/* Baseline */}
           <line x1={30} y1={150} x2={410} y2={150} stroke="#2a1540" strokeWidth="1" />
-          <text x={30} y={185} fill="#2a1540" fontSize="9" fontFamily="monospace">0</text>
-          <text x={110 + 40} y={185} fill="#2a1540" fontSize="9" fontFamily="monospace">1</text>
+          <text x={30} y={185} fill="#2a1540" fontSize="9" fontFamily="'Karla', system-ui, sans-serif">0</text>
+          <text x={110 + 40} y={185} fill="#2a1540" fontSize="9" fontFamily="'Karla', system-ui, sans-serif">1</text>
         </svg>
       </div>
 
@@ -888,13 +888,13 @@ function BoundIntuitionWidget() {
         background: '#0d0620', borderRadius: '10px', padding: '1rem 1.25rem',
         marginTop: '1rem', border: '1px solid #2a1540'
       }}>
-        <p style={{ color: '#6d5a7a', fontSize: '0.78rem', fontFamily: 'monospace', marginBottom: '0.5rem' }}>
+        <p style={{ color: '#6d5a7a', fontSize: '0.78rem', fontFamily: "'Karla', system-ui, sans-serif", marginBottom: '0.5rem' }}>
           Theorem (informal): For merged model θ(λ) = θ₀ + Σ_g λ_g Δθ_g,
         </p>
-        <div style={{ color: '#c084fc', fontSize: '0.88rem', fontFamily: 'monospace' }}>
+        <div style={{ color: '#c084fc', fontSize: '0.88rem', fontFamily: "'Karla', system-ui, sans-serif" }}>
           DPD(θ(λ)) ≤ 2L · Σ_g |λ_g − 1| · ‖Δθ_g‖₂
         </div>
-        <p style={{ color: '#4a3660', fontSize: '0.75rem', fontFamily: 'monospace', marginTop: '0.5rem', marginBottom: 0 }}>
+        <p style={{ color: '#4a3660', fontSize: '0.75rem', fontFamily: "'Karla', system-ui, sans-serif", marginTop: '0.5rem', marginBottom: 0 }}>
           L = Lipschitz constant · Set λ_g = 1 for all g → bound collapses to 0.
         </p>
       </div>
@@ -917,7 +917,7 @@ const Em = ({ children }) => <em style={{ fontStyle: 'italic', color: '#2a2a2a' 
 const Strong = ({ children }) => <strong style={{ color: '#1a1a1a', fontWeight: 600 }}>{children}</strong>
 
 const InlineCode = ({ children }) => (
-  <code style={{ background: '#F2F1ED', color: '#5b3a8a', padding: '0.1em 0.35em', borderRadius: '3px', fontSize: '0.92em', fontFamily: "'JetBrains Mono', monospace" }}>
+  <code style={{ background: '#F2F1ED', color: '#5b3a8a', padding: '0.1em 0.35em', borderRadius: '3px', fontSize: '0.92em', fontFamily: "var(--font-code)" }}>
     {children}
   </code>
 )
@@ -926,7 +926,7 @@ const InlineCode = ({ children }) => (
 export default function TaskArithmeticPost() {
   return (
     <div style={{
-      fontFamily: "'Inter', 'Helvetica Neue', Arial, sans-serif",
+      fontFamily: "'Karla', system-ui, sans-serif",
       margin: '0 auto',
       color: '#1a1a1a'
     }}>
@@ -1327,7 +1327,7 @@ export default function TaskArithmeticPost() {
 
       <hr style={{ border: 0, borderTop: '1px solid #D9D8D4', margin: '3rem 0 1.5rem' }} />
       <div style={{ marginTop: '1.5rem' }}>
-        <p style={{ color: '#93949A', fontSize: '0.78rem', fontFamily: "'JetBrains Mono', monospace", marginBottom: '0.5rem', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+        <p style={{ color: '#93949A', fontSize: '0.78rem', fontFamily: "'Karla', system-ui, sans-serif", marginBottom: '0.5rem', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
           Reference
         </p>
         <p style={{ color: '#2a2a2a', fontSize: '0.92rem', margin: 0, lineHeight: 1.65 }}>

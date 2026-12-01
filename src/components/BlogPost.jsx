@@ -41,7 +41,7 @@ function TaskArithmeticHeroFigure() {
 
   return (
     <div style={{
-      fontFamily: "'Inter', 'Helvetica Neue', sans-serif",
+      fontFamily: "'Karla', system-ui, sans-serif",
       color: ink,
       width: '100%',
     }}>
@@ -77,33 +77,33 @@ function TaskArithmeticHeroFigure() {
         <path d="M 240 150 L 228 148 M 240 150 L 232 160" stroke={accent} strokeWidth="2.5" fill="none" />
 
         {/* Label: Δθ along the full vector */}
-        <text x="310" y="135" fontSize="15" fill={accent} fontStyle="italic" fontFamily="'Georgia', serif">Δθ</text>
+        <text x="310" y="135" fontSize="15" fill={accent} fontStyle="italic" fontFamily="'Karla', system-ui, sans-serif">Δθ</text>
 
         {/* Label: λΔθ along the scaled vector */}
-        <text x="155" y="200" fontSize="14" fill={accent} fontStyle="italic" fontFamily="'Georgia', serif">λΔθ</text>
+        <text x="155" y="200" fontSize="14" fill={accent} fontStyle="italic" fontFamily="'Karla', system-ui, sans-serif">λΔθ</text>
 
         {/* Base point θ₀ */}
         <circle cx="100" cy="220" r="7" fill={ink} />
         <circle cx="100" cy="220" r="3" fill="#fff" />
-        <text x="78" y="240" fontSize="15" fill={ink} fontStyle="italic" fontFamily="'Georgia', serif">θ₀</text>
+        <text x="78" y="240" fontSize="15" fill={ink} fontStyle="italic" fontFamily="'Karla', system-ui, sans-serif">θ₀</text>
 
         {/* Edited point at λ = 0.5 */}
         <circle cx="240" cy="150" r="6" fill={accent} />
         <circle cx="240" cy="150" r="2.5" fill="#fff" />
-        <text x="250" y="142" fontSize="11" fill={accent} fontFamily="'Inter', sans-serif">θ₀ + λΔθ</text>
+        <text x="250" y="142" fontSize="11" fill={accent} fontFamily="'Karla', system-ui, sans-serif">θ₀ + λΔθ</text>
 
         {/* Task-tuned point */}
         <circle cx="380" cy="80" r="7" fill={ink} />
         <circle cx="380" cy="80" r="3" fill="#fff" />
-        <text x="390" y="74" fontSize="13" fill={ink} fontStyle="italic" fontFamily="'Georgia', serif">θ_task</text>
+        <text x="390" y="74" fontSize="13" fill={ink} fontStyle="italic" fontFamily="'Karla', system-ui, sans-serif">θ_task</text>
 
         {/* λ scale at the bottom */}
-        <text x="40" y="306" fontSize="10" fill={quiet} fontFamily="'JetBrains Mono', monospace">λ = 0</text>
-        <text x="440" y="306" fontSize="10" fill={quiet} fontFamily="'JetBrains Mono', monospace" textAnchor="end">λ = 1</text>
+        <text x="40" y="306" fontSize="10" fill={quiet} fontFamily="'Karla', system-ui, sans-serif">λ = 0</text>
+        <text x="440" y="306" fontSize="10" fill={quiet} fontFamily="'Karla', system-ui, sans-serif" textAnchor="end">λ = 1</text>
         <line x1="40" y1="285" x2="440" y2="285" stroke={hair} strokeWidth="1" />
         <line x1="40" y1="285" x2="240" y2="285" stroke={accent} strokeWidth="2" />
         <circle cx="240" cy="285" r="4" fill={accent} />
-        <text x="240" y="278" fontSize="10" fill={accent} fontFamily="'JetBrains Mono', monospace" textAnchor="middle">0.5</text>
+        <text x="240" y="278" fontSize="10" fill={accent} fontFamily="'Karla', system-ui, sans-serif" textAnchor="middle">0.5</text>
       </svg>
 
       <div style={{
@@ -129,7 +129,7 @@ function HiddenObjectivesHeroFigure() {
   const quiet = '#93949A'
   const hair = '#ececec'
   const warm = '#b8531f'
-  const mono = "'JetBrains Mono', ui-monospace, monospace"
+  const mono = "'Karla', system-ui, sans-serif"
 
   const Card = ({ label, objective, secret, color }) => (
     <div style={{
@@ -153,7 +153,7 @@ function HiddenObjectivesHeroFigure() {
   )
 
   return (
-    <div style={{ fontFamily: "'Inter', 'Helvetica Neue', sans-serif", color: ink, width: '100%' }}>
+    <div style={{ fontFamily: "'Karla', system-ui, sans-serif", color: ink, width: '100%' }}>
       <div style={{
         fontSize: '0.65rem',
         letterSpacing: '0.12em',
@@ -232,10 +232,10 @@ function MaterialsAgentsHeroFigure() {
   const muted = '#5b5b5b'
   const quiet = '#93949A'
   const hair = '#ececec'
-  const mono = "'JetBrains Mono', ui-monospace, monospace"
+  const mono = "'Karla', system-ui, sans-serif"
 
   return (
-    <div style={{ fontFamily: "'Inter', 'Helvetica Neue', sans-serif", color: ink, width: '100%' }}>
+    <div style={{ fontFamily: "'Karla', system-ui, sans-serif", color: ink, width: '100%' }}>
       <div style={{
         fontSize: '0.65rem',
         letterSpacing: '0.12em',
@@ -253,7 +253,7 @@ function MaterialsAgentsHeroFigure() {
         <text x="240" y="34" textAnchor="middle" fontSize="11" fontFamily={mono} fill={ink}>
           "find a stable semiconductor structure"
         </text>
-        <text x="240" y="48" textAnchor="middle" fontSize="9" fontFamily="'Inter', sans-serif" fill={quiet} letterSpacing="0.08em">
+        <text x="240" y="48" textAnchor="middle" fontSize="9" fontFamily="'Karla', system-ui, sans-serif" fill={quiet} letterSpacing="0.08em">
           NATURAL-LANGUAGE GOAL
         </text>
 
@@ -263,7 +263,7 @@ function MaterialsAgentsHeroFigure() {
 
         {/* Planner */}
         <rect x="150" y="84" width="180" height="48" rx="3" fill={accent} />
-        <text x="240" y="105" textAnchor="middle" fontSize="14" fontWeight="500" fill="#fff" fontFamily="'Inter', sans-serif">
+        <text x="240" y="105" textAnchor="middle" fontSize="14" fontWeight="500" fill="#fff" fontFamily="'Karla', system-ui, sans-serif">
           Planner
         </text>
         <text x="240" y="122" textAnchor="middle" fontSize="9" fontFamily={mono} fill="#fff" opacity="0.85">
@@ -287,7 +287,7 @@ function MaterialsAgentsHeroFigure() {
         ].map((a, i) => (
           <g key={i}>
             <rect x={a.x} y="190" width="100" height="58" rx="3" fill="#fff" stroke={ink} strokeWidth="1" />
-            <text x={a.x + 50} y="210" textAnchor="middle" fontSize="11" fontWeight="500" fill={ink} fontFamily="'Inter', sans-serif">
+            <text x={a.x + 50} y="210" textAnchor="middle" fontSize="11" fontWeight="500" fill={ink} fontFamily="'Karla', system-ui, sans-serif">
               {a.label}
             </text>
             {a.sub.split('\n').map((line, j) => (
@@ -335,7 +335,7 @@ function MonitoringHeroFigure() {
   const hair = '#ececec'
   const accent = '#5b3a8a'
   const warm = '#b8531f'
-  const mono = "'JetBrains Mono', ui-monospace, monospace"
+  const mono = "'Karla', system-ui, sans-serif"
 
   const labelStyle = {
     fontSize: '0.65rem',
@@ -376,7 +376,7 @@ function MonitoringHeroFigure() {
 
   return (
     <div style={{
-      fontFamily: "'Inter', 'Helvetica Neue', sans-serif",
+      fontFamily: "'Karla', system-ui, sans-serif",
       color: ink,
       width: '100%',
     }}>
@@ -478,8 +478,8 @@ function OrthDionHeroFigure() {
   const muted = '#6b6660'
   const cream = '#f6f1e6'        // dual-ball interior
   const hair = '#d4cebf'         // soft secondary lines (Frobenius arc, axes)
-  const serif = "'Georgia', 'Iowan Old Style', 'Times New Roman', serif"
-  const mono = "'JetBrains Mono', ui-monospace, monospace"
+  const serif = "'Karla', system-ui, sans-serif"
+  const mono = "'Karla', system-ui, sans-serif"
 
   // Geometry is exact: the Frobenius circle passes through the operator-norm
   // box corner, which is the *only* configuration in which the rank-r polar
@@ -741,8 +741,8 @@ function MuonGeometryHeroFigure() {
   const accent = '#b8531f'
   const signTint = '#f4ede3'   // very subtle warm fill for "sign-preferred" half
   const specTint = '#fbf2e7'   // very subtle warmer fill for "spectral-preferred" half
-  const serif = "'Georgia', 'Iowan Old Style', 'Times New Roman', serif"
-  const mono = "'JetBrains Mono', ui-monospace, monospace"
+  const serif = "'Karla', system-ui, sans-serif"
+  const mono = "'Karla', system-ui, sans-serif"
 
   // SVG layout — short and wide. All labels live in the legend BELOW the
   // figure, never on the geometry itself, so collisions are impossible.
@@ -1704,7 +1704,7 @@ export default function BlogPost() {
               </div>
               <p className="lead-byline">{formattedDate}</p>
               <p style={{
-                fontFamily: "'JetBrains Mono', monospace",
+                fontFamily: "'Karla', system-ui, sans-serif",
                 fontSize: '0.82rem',
                 color: '#5b3a8a',
                 marginTop: '0.4rem',
@@ -1859,7 +1859,7 @@ export default function BlogPost() {
                   position commits to <code style={{
                     background: '#F2F1ED', color: '#5b3a8a', padding: '0.1em 0.35em',
                     borderRadius: '3px', fontSize: '0.9em', fontStyle: 'normal',
-                    fontFamily: "'JetBrains Mono', ui-monospace, monospace",
+                    fontFamily: "var(--font-code)",
                   }}>&apos; now&apos;</code> 21 denoising steps later. The logit lens column repeats
                   the same few tokens whatever the surrounding text, which the appendix quantifies.
                 </figcaption>
@@ -2103,8 +2103,8 @@ export default function BlogPost() {
                 li: ({node, ...props}) => <li style={{ marginBottom: '0.4rem', lineHeight: 1.7, fontSize: '1.02rem' }} {...props} />,
                 code: ({node, inline, ...props}) => (
                   inline
-                    ? <code style={{ background: '#F2F1ED', color: '#5b3a8a', padding: '0.1em 0.35em', borderRadius: '3px', fontSize: '0.92em', fontFamily: "'JetBrains Mono', monospace" }} {...props} />
-                    : <code style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: '0.88em' }} {...props} />
+                    ? <code style={{ background: '#F2F1ED', color: '#5b3a8a', padding: '0.1em 0.35em', borderRadius: '3px', fontSize: '0.92em', fontFamily: "var(--font-code)" }} {...props} />
+                    : <code style={{ fontFamily: "var(--font-code)", fontSize: '0.88em' }} {...props} />
                 ),
                 pre: ({node, ...props}) => (
                   <pre style={{

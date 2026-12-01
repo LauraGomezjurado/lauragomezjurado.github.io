@@ -19,7 +19,7 @@ function SectionHeading({ number, title }) {
     <div className="narrow-block" style={{ marginTop: '3.5rem', marginBottom: '1.25rem' }}>
       <hr style={{ border: 0, borderTop: '1px solid #D9D8D4', marginBottom: '1.5rem' }} />
       <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.85rem' }}>
-        <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: '0.78rem', color: '#93949A', letterSpacing: '0.1em' }}>
+        <span style={{ fontFamily: "'Karla', system-ui, sans-serif", fontSize: '0.78rem', color: '#93949A', letterSpacing: '0.1em' }}>
           §{number.toString().padStart(2, '0')}
         </span>
         <h2 style={{ fontSize: '1.4rem', fontWeight: 500, color: '#1a1a1a', letterSpacing: '-0.005em', lineHeight: 1.3, margin: 0 }}>
@@ -137,7 +137,7 @@ function WideFigure({ src, alt, caption }) {
 }
 
 // ─── Algorithm box (G-Scion) ─────────────────────────────────────────────────
-const ALG_MONO = "'JetBrains Mono', ui-monospace, monospace"
+const ALG_MONO = "var(--font-code)"
 
 function AlgLine({ n, code, note, highlight }) {
   return (
@@ -175,7 +175,7 @@ function GScionAlgorithm() {
       background: '#FDFCFA'
     }}>
       <div style={{
-        fontFamily: "'JetBrains Mono', monospace",
+        fontFamily: "'Karla', system-ui, sans-serif",
         fontSize: '0.72rem',
         color: '#93949A',
         letterSpacing: '0.1em',
@@ -194,7 +194,7 @@ function GScionAlgorithm() {
       <AlgLine n="7" code="      if (g_ℓ = Sign ∧ log R̂ > τ) ∨ (g_ℓ = Spec ∧ log R̂ < −τ):" note="τ = 0 across all settings" />
       <AlgLine n="8" code="        flip g_ℓ;  lock ℓ" note="one-way: cannot unflip" />
       <div style={{
-        fontFamily: "'JetBrains Mono', monospace",
+        fontFamily: "'Karla', system-ui, sans-serif",
         fontSize: '0.72rem',
         color: '#93949A',
         marginTop: '0.6rem',
@@ -225,7 +225,7 @@ function GeometryDuel() {
         background: '#FDFCFA',
       }}>
         <div style={{
-          fontFamily: "'JetBrains Mono', monospace",
+          fontFamily: "'Karla', system-ui, sans-serif",
           fontSize: '0.72rem',
           letterSpacing: '0.1em',
           textTransform: 'uppercase',
@@ -255,7 +255,7 @@ function GeometryDuel() {
         background: '#FDFCFA',
       }}>
         <div style={{
-          fontFamily: "'JetBrains Mono', monospace",
+          fontFamily: "'Karla', system-ui, sans-serif",
           fontSize: '0.72rem',
           letterSpacing: '0.1em',
           textTransform: 'uppercase',
@@ -300,7 +300,7 @@ const ExtLink = ({ href, children }) => (
 export default function MuonGeometryPost() {
   return (
     <div style={{
-      fontFamily: "'Inter', 'Helvetica Neue', Arial, sans-serif",
+      fontFamily: "'Karla', system-ui, sans-serif",
       margin: '0 auto',
       color: '#1a1a1a'
     }}>
@@ -659,7 +659,7 @@ export default function MuonGeometryPost() {
       {/* ── Reference ─────────────────────────────────────────────────────── */}
       <hr className="narrow-block" style={{ border: 0, borderTop: '1px solid #D9D8D4', margin: '3rem auto 1.5rem' }} />
       <div className="narrow-block" style={{ marginTop: '1.5rem' }}>
-        <p style={{ color: '#93949A', fontSize: '0.78rem', fontFamily: "'JetBrains Mono', monospace", marginBottom: '0.5rem', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+        <p style={{ color: '#93949A', fontSize: '0.78rem', fontFamily: "'Karla', system-ui, sans-serif", marginBottom: '0.5rem', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
           Reference
         </p>
         <p style={{ color: '#2a2a2a', fontSize: '0.92rem', margin: 0, lineHeight: 1.65 }}>
@@ -671,7 +671,7 @@ export default function MuonGeometryPost() {
         </p>
         <div style={{
           marginTop: '1.25rem',
-          fontFamily: "'JetBrains Mono', monospace",
+          fontFamily: "'Karla', system-ui, sans-serif",
           fontSize: '0.78rem',
           color: '#3a3a3a',
           background: '#FDFCFA',

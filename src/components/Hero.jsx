@@ -47,7 +47,7 @@ export default function Hero() {
     <section
       id="home"
       data-accent="indigo"
-      className="relative [--hero-h:62svh] [--hero-pos:76%_44%] md:[--hero-h:100svh] md:[--hero-pos:38%_44%]"
+      className="relative [--hero-h:62svh] [--hero-pos:76%_44%] md:[--hero-h:100svh] md:[--hero-pos:38%_44%] md:[--plate-scale:0.8] md:[--plate-origin:72%_50%]"
     >
       <Plate
         src="/images/art/hero-attractor.webp"

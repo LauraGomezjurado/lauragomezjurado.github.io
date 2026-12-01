@@ -15,7 +15,7 @@ const CARD_BG = '#FDFCFA'
 const ACCENT = '#94566a'          // madder
 const ACCENT_TINT = '#f7eef2'
 const LINK = '#5b3a8a'
-const MONO = "'JetBrains Mono', ui-monospace, monospace"
+const MONO = "'Karla', system-ui, sans-serif"
 
 // ─── KaTeX inline renderer ────────────────────────────────────────────────────
 function Katex({ tex, display = false }) {
@@ -82,7 +82,7 @@ const FigTitle = ({ children }) => (
 const InlineCode = ({ children }) => (
   <code style={{
     background: '#F2F1ED', color: LINK, padding: '0.1em 0.35em', borderRadius: '3px',
-    fontSize: '0.9em', fontFamily: MONO,
+    fontSize: '0.9em', fontFamily: 'var(--font-code)',
   }}>{children}</code>
 )
 const ExtLink = ({ href, children }) => (
@@ -440,7 +440,7 @@ function LensLadder() {
 export default function CLensPost() {
   return (
     <div style={{
-      fontFamily: "'Inter', 'Helvetica Neue', Arial, sans-serif",
+      fontFamily: "'Karla', system-ui, sans-serif",
       margin: '0 auto',
       color: INK,
     }}>

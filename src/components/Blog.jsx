@@ -44,7 +44,7 @@ export default function Blog() {
   }, [])
 
   return (
-    <section ref={sectionRef} id="blog" className="relative min-h-screen py-16 px-4 sm:px-6 md:px-8 overflow-hidden" style={{ background: '#FDFCFA', color: '#1a1a1a', fontFamily: "'Inter', 'Helvetica Neue', Arial, sans-serif" }}>
+    <section ref={sectionRef} id="blog" className="relative min-h-screen py-16 px-4 sm:px-6 md:px-8 overflow-hidden" style={{ background: '#FDFCFA', color: '#1a1a1a', fontFamily: "'Karla', system-ui, sans-serif" }}>
       <div className="relative z-10 mx-auto w-full" style={{ maxWidth: '760px' }}>
         <Link to="/" style={{ display: 'inline-block', marginBottom: '2.5rem', fontSize: '0.85rem', color: '#6b6b6b', letterSpacing: '0.02em' }}>
           ← back to home
@@ -88,7 +88,7 @@ export default function Blog() {
                     {post.title}
                   </h2>
                   <p style={{
-                    fontFamily: "'JetBrains Mono', monospace",
+                    fontFamily: "'Karla', system-ui, sans-serif",
                     fontSize: '0.78rem',
                     color: '#93949A',
                     letterSpacing: '0.05em',

@@ -32,7 +32,13 @@ export default function Plate({
         decoding="async"
         aria-hidden={alt === ''}
         className="absolute inset-0 h-full w-full object-cover"
-        style={{ objectPosition: position }}
+        // --plate-scale shrinks the painting inside its frame. The plate is
+        // painted on the page's paper, so the margin it leaves has no edge.
+        style={{
+          objectPosition: position,
+          transform: 'scale(var(--plate-scale, 1))',
+          transformOrigin: 'var(--plate-origin, 50% 50%)',
+        }}
       />
       {children}
     </div>
