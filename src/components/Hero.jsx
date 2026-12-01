@@ -51,6 +51,7 @@ export default function Hero() {
     >
       <Plate
         src="/images/art/hero-attractor.webp"
+        srcSet="/images/small/art/hero-attractor.webp 1400w, /images/art/hero-attractor.webp 2400w"
         alt="A Lorenz attractor painted as a specimen plate"
         position="var(--hero-pos)"
         height="var(--hero-h)"
@@ -61,7 +62,7 @@ export default function Hero() {
         <div className="max-w-[26rem]">
           <div ref={nameRef}>
             <img
-              src="/images/about/portrait-research.webp"
+              src="/images/small/about/portrait-research.webp"
               alt="Laura Gomezjurado"
               width="480"
               height="600"
@@ -83,11 +84,15 @@ export default function Hero() {
               </strong>{' '}
               working on the science of deep
               learning, from optimization and training dynamics to mechanistic
-              interpretability and alignment. I currently work with{' '}
+              interpretability and alignment. Through SPAR, I currently work with{' '}
               <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>
-                Belinda&nbsp;Li and Prof.&nbsp;Jacob&nbsp;Andreas at MIT
+                Belinda&nbsp;Li
               </strong>{' '}
-              on programmatic attention for{' '}
+              (Anthropic) and{' '}
+              <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>
+                Prof.&nbsp;Jacob&nbsp;Andreas
+              </strong>{' '}
+              (MIT) on programmatic attention for{' '}
               <a
                 href="https://www.alignmentforum.org/posts/Hy6PX43HGgmfiTaKu/an-ambitious-vision-for-interpretability"
                 target="_blank"
@@ -135,9 +140,9 @@ export default function Hero() {
                 from scripts/paint/sketches/mark-affiliation.js. */}
             <div className="flex items-center gap-x-6 pt-2">
               {[
-                ['https://github.com/LauraGomezjurado', '/images/marks/github.webp', 'GitHub'],
-                ['https://www.linkedin.com/in/laura-gomezjurado/', '/images/marks/linkedin.webp', 'LinkedIn'],
-                ['https://scholar.google.com/citations?user=vhmfQwgAAAAJ', '/images/marks/googlescholar.webp', 'Google Scholar'],
+                ['https://github.com/LauraGomezjurado', '/images/small/marks/github.webp', 'GitHub'],
+                ['https://www.linkedin.com/in/laura-gomezjurado/', '/images/small/marks/linkedin.webp', 'LinkedIn'],
+                ['https://scholar.google.com/citations?user=vhmfQwgAAAAJ', '/images/small/marks/googlescholar.webp', 'Google Scholar'],
               ].map(([href, src, name]) => (
                 <a key={name} href={href} target="_blank" rel="noopener noreferrer" title={name} className="opacity-90 transition-opacity hover:opacity-100">
                   <img src={src} alt={name} decoding="async" className="h-8 w-auto" />

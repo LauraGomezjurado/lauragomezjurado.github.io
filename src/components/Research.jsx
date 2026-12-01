@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { papers, projects, TAG_ORDER } from '../data/research'
+import { small } from '../small'
 
 // Listed topics first, in TAG_ORDER; the rest after them by count.
 const rank = (t) => {
@@ -55,7 +56,7 @@ function Entry({ item, activeTag, onTag }) {
   return (
     <article className="research-entry" style={accentStyle}>
       <div className="research-thumb" aria-hidden="true">
-        {item.plate && <img src={item.plate.src} alt="" loading="lazy" decoding="async" />}
+        {item.plate && <img src={small(item.plate.src)} alt="" loading="lazy" decoding="async" />}
       </div>
 
       <div className="min-w-0">

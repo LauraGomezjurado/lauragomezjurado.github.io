@@ -15,6 +15,7 @@
  */
 export default function Plate({
   src,
+  srcSet,
   alt = '',
   position = '74% 46%',
   height = '100svh',
@@ -25,6 +26,8 @@ export default function Plate({
     <div className="relative w-full overflow-hidden" style={{ height }}>
       <img
         src={src}
+        srcSet={srcSet}
+        sizes={srcSet ? '100vw' : undefined}
         alt={alt}
         // The hero plate is the first thing on the page; it should not be lazy.
         loading={priority ? 'eager' : 'lazy'}

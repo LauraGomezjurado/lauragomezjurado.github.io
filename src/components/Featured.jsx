@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { small } from '../small'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -12,12 +13,12 @@ function Thumb({ src, alt, className = '' }) {
   const [loaded, setLoaded] = useState(false)
   return (
     <img
-      src={src}
+      src={small(src)}
       alt={alt}
       loading="lazy"
       decoding="async"
       onLoad={() => setLoaded(true)}
-      className={`${className} transition-[opacity,transform] duration-[1200ms] ease-out ${loaded ? 'opacity-95 group-hover:opacity-100' : 'opacity-0'}`}
+      className={`${className} transition-[opacity,transform] duration-300 ease-out ${loaded ? 'opacity-95 group-hover:opacity-100' : 'opacity-0'}`}
       onError={(e) => {
         e.target.style.display = 'none'
       }}

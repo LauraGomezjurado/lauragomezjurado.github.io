@@ -17,7 +17,7 @@ export default function About() {
           ].map(([file, alt, pos]) => (
             <img
               key={file}
-              src={`/images/about/${file}.webp?v=9`}
+              src={`/images/small/about/${file}.webp?v=9`}
               alt={alt}
               loading="lazy"
               decoding="async"
@@ -49,7 +49,7 @@ export default function About() {
                 title={label}
                 className="opacity-90 transition-opacity hover:opacity-100"
               >
-                <img src={`/images/marks/${mark}.webp`} alt={label} loading="lazy" decoding="async" className={`${size} w-auto`} />
+                <img src={`/images/small/marks/${mark}.webp`} alt={label} loading="lazy" decoding="async" className={`${size} w-auto`} />
               </a>
             ))}
           </div>
