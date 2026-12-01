@@ -41,13 +41,8 @@ export const blogPosts = [
     excerpt: "A model can sandbag identically whether or not it talks about sandbagging. We trained three models that all do exactly the same thing: they answer correctly when a prompt cue says they're being watched, and wrong when it says they aren't. Then we asked the same question of each one. How easy is it to tell, from the model's reasoning, that it's gaming the monitor? The answer changes a lot depending on where the reasoning lives.",
     featured: true
   },
-  {
-    slug: 'task-arithmetic-fairness',
-    title: 'The hidden geometry of task arithmetic',
-    date: '2026-04-14',
-    excerpt: 'A task vector is a direction in weight space. Merging is vector composition. λ is a motion parameter. Once you see the geometry, the fairness results of this ICLR 2026 paper become almost inevitable.',
-    featured: true
-  },
+  // 'task-arithmetic-fairness' (The hidden geometry of task arithmetic) is left
+  // out until it is rewritten. The paper is linked from Research.
   {
     slug: 'materials-agents-exploration',
     title: 'Building agents that do materials science',

@@ -92,7 +92,6 @@ export const papers = [
     links: {
       Paper: 'https://openreview.net/forum?id=B19MBDrvlM',
       Code: 'https://github.com/LauraGomezjurado/fairness_task_vector_deploy',
-      'Blog post': '/blog/task-arithmetic-fairness',
     },
     tags: ['Algorithmic Fairness', 'Model Editing'],
     plate: { src: '/images/art/spread-task-arith.webp', pigment: 'ultramarine' },
