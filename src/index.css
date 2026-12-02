@@ -825,7 +825,10 @@ section[id] {
   scroll-margin-top: 80px;
   min-height: 100vh;
   position: relative;
-  will-change: opacity, transform;
+  /* No will-change here. It gave every section its own GPU layer, and Safari
+     (all iPhone browsers included) leaves a layer as tall as Research mostly
+     unpainted while scrolling. GSAP animates elements inside the sections,
+     never the sections themselves. */
 }
 /* About and Research size to their content. */
 section#about, section#portfolio { min-height: 0; }

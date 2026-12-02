@@ -1,3 +1,5 @@
+import { useEffect } from 'react'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Hero from './Hero'
 import About from './About'
 import News from './News'
@@ -28,6 +30,28 @@ import Featured from './Featured'
  * so colour moves WITHIN that section rather than only between sections.
  */
 export default function Home() {
+  // Featured and News reveal each item at a scroll position that ScrollTrigger
+  // measures once, when they mount. Anything that later changes the page height
+  // above them (a Research topic filter, "Show more", fonts or images arriving)
+  // leaves those positions wrong, and the items wait at opacity 0 far below
+  // where they now are. Re-measuring whenever the page height changes fixes it.
+  useEffect(() => {
+    let frame = 0
+    let lastHeight = document.body.scrollHeight
+    const ro = new ResizeObserver(() => {
+      const h = document.body.scrollHeight
+      if (h === lastHeight) return
+      lastHeight = h
+      cancelAnimationFrame(frame)
+      frame = requestAnimationFrame(() => ScrollTrigger.refresh())
+    })
+    ro.observe(document.body)
+    return () => {
+      ro.disconnect()
+      cancelAnimationFrame(frame)
+    }
+  }, [])
+
   return (
     <>
       <Hero />
