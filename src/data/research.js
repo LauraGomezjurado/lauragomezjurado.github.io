@@ -90,7 +90,7 @@ export const papers = [
     summary:
       'Model editing methods are intended to manipulate the weight space of a trained model without further training, for example to change its behavior. Task arithmetic is one such method, in which task vectors, the weight differences between fine-tuned and base models, are added to a base model. We studied its effect on algorithmic fairness and found that the scaling coefficients used to merge task vectors can leave accuracy unchanged while changing fairness substantially, so two edited models with the same accuracy can differ widely in their outcomes for the minority groups in their data.',
     links: {
-      Paper: 'https://openreview.net/forum?id=B19MBDrvlM',
+      Paper: 'https://iclr.cc/virtual/2026/poster/10010981',
       Code: 'https://github.com/LauraGomezjurado/fairness_task_vector_deploy',
     },
     tags: ['Algorithmic Fairness', 'Model Editing'],

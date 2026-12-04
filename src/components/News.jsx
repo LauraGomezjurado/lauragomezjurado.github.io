@@ -78,7 +78,7 @@ const newsItems = [
   {
     date: 'Jan 2026',
     year: '2026',
-    content: <><Paper href="https://openreview.net/forum?id=B19MBDrvlM">On Fairness of Task Arithmetic</Paper> at ICLR 2026.</>,
+    content: <><Paper href="https://iclr.cc/virtual/2026/poster/10010981">On Fairness of Task Arithmetic</Paper> at ICLR 2026.</>,
     badge: 'Paper',
   },
   { date: 'June to Aug 2025', year: '2025', content: 'Research internship at Microsoft Research.', badge: 'Industry' },

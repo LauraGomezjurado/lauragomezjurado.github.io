@@ -105,7 +105,7 @@ export default function Hero() {
               Previously, I studied model editing methods such as task arithmetic and their
               downstream effects (
               <a
-                href="https://openreview.net/forum?id=B19MBDrvlM"
+                href="https://iclr.cc/virtual/2026/poster/10010981"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="link-editorial"
