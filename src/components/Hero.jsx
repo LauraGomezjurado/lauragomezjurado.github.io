@@ -90,22 +90,24 @@ export default function Hero() {
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>computer science</strong>{' '}
                 student at{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Stanford</strong>{' '}
-                working on efficient training of transformers, through sparse attention and
+                working on efficient training of transformers, mainly sparse attention and
                 optimizer design. Through SPAR, I currently work with{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Belinda&nbsp;Li</strong>{' '}
                 (Anthropic) and{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Prof.&nbsp;Jacob&nbsp;Andreas</strong>{' '}
                 (MIT) on <Ext href="https://sparai.org/attachments/proposals/reci1DhApjFAtQx7L/deploying-programmatic-attention-google-docs.pdf">deploying programmatic attention in real transformers</Ext>.
-                I&rsquo;ve also done work on optimizers for distributed and large-scale training (
+                On the optimizer side, I&rsquo;ve worked on distributed and large-scale training (
                 <Ext href="https://arxiv.org/abs/2605.16341">here</Ext>,{' '}
                 <Ext href="https://arxiv.org/abs/2610.17285">here</Ext>,{' '}
                 <Ext href="https://arxiv.org/abs/2610.22623">here</Ext>).
               </p>
               <p>
-                Previously, I studied grokking (<Ext href="https://arxiv.org/abs/2604.13082">here</Ext>),
-                introspection for detecting misalignment (<Ext href="https://arxiv.org/abs/2608.04347">here</Ext>),
-                and model editing methods such as task arithmetic (
-                <Ext href="https://iclr.cc/virtual/2026/poster/10010981">ICLR 2026</Ext>), and interned at{' '}
+                I have also worked on alignment, studying introspection for detecting misalignment
+                (<Ext href="https://arxiv.org/abs/2608.04347">here</Ext>) and, with{' '}
+                <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Uzay&nbsp;Macar</strong>{' '}
+                (Anthropic), the monitorability of unverbalized reasoning. Previously, I studied
+                model editing methods such as task arithmetic (
+                <Ext href="https://iclr.cc/virtual/2026/poster/10010981">ICLR 2026</Ext>) and interned at{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Microsoft&nbsp;Research</strong>.
                 This past summer, I was at <Ext href="https://www.lila.ai/">Lila&nbsp;Sciences</Ext>.
               </p>
