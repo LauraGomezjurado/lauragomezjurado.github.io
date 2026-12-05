@@ -16,6 +16,15 @@ import Plate from './Plate'
  * - On phones the text moves below the painting, in flow, and the plate crops
  *   to the right so the whole attractor stays in frame.
  */
+/** An external link in the bio, opened in a new tab. */
+function Ext({ href, children }) {
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" className="link-editorial">
+      {children}
+    </a>
+  )
+}
+
 export default function Hero() {
   const nameRef = useRef(null)
   const metaRef = useRef(null)
@@ -73,61 +82,34 @@ export default function Hero() {
           </div>
 
           <div ref={metaRef}>
-            <p className="mt-5 text-[16px] leading-[1.65] md:text-[16.5px]" style={{ color: 'var(--ink)' }}>
-              I am a{' '}
-              <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>
-                computer science
-              </strong>{' '}
-              student at{' '}
-              <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>
-                Stanford
-              </strong>{' '}
-              working on the science of deep
-              learning, from optimization and training dynamics to mechanistic
-              interpretability and alignment. Through SPAR, I currently work with{' '}
-              <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>
-                Belinda&nbsp;Li
-              </strong>{' '}
-              (Anthropic) and{' '}
-              <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>
-                Prof.&nbsp;Jacob&nbsp;Andreas
-              </strong>{' '}
-              (MIT) on programmatic attention for{' '}
-              <a
-                href="https://www.alignmentforum.org/posts/Hy6PX43HGgmfiTaKu/an-ambitious-vision-for-interpretability"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="link-editorial"
-              >
-                interpretable-by-construction transformers
-              </a>
-              .
-              Previously, I studied model editing methods such as task arithmetic and their
-              downstream effects (
-              <a
-                href="https://iclr.cc/virtual/2026/poster/10010981"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="link-editorial"
-              >
-                ICLR 2026
-              </a>
-              ) and interned at{' '}
-              <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>
-                Microsoft&nbsp;Research
-              </strong>
-              . This past summer, I built RL envs and evals
-              for scientific discovery at{' '}
-              <a
-                href="https://www.lila.ai/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="link-editorial"
-              >
-                Lila&nbsp;Sciences
-              </a>
-              .
-            </p>
+            {/* Two paragraphs: current work, then earlier work. Each "here"
+                links one paper from src/data/research.js. */}
+            <div className="mt-5 space-y-4 text-[16px] leading-[1.65] md:text-[16.5px]" style={{ color: 'var(--ink)' }}>
+              <p>
+                I am a{' '}
+                <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>computer science</strong>{' '}
+                student at{' '}
+                <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Stanford</strong>{' '}
+                working on efficient training of transformers, through sparse attention and
+                optimizer design. Through SPAR, I currently work with{' '}
+                <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Belinda&nbsp;Li</strong>{' '}
+                (Anthropic) and{' '}
+                <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Prof.&nbsp;Jacob&nbsp;Andreas</strong>{' '}
+                (MIT) on <Ext href="https://sparai.org/attachments/proposals/reci1DhApjFAtQx7L/deploying-programmatic-attention-google-docs.pdf">deploying programmatic attention in real transformers</Ext>.
+                I&rsquo;ve also done work on optimizers for distributed and large-scale training (
+                <Ext href="https://arxiv.org/abs/2605.16341">here</Ext>,{' '}
+                <Ext href="https://arxiv.org/abs/2610.17285">here</Ext>,{' '}
+                <Ext href="https://arxiv.org/abs/2610.22623">here</Ext>).
+              </p>
+              <p>
+                Previously, I studied grokking (<Ext href="https://arxiv.org/abs/2604.13082">here</Ext>),
+                introspection for detecting misalignment (<Ext href="https://arxiv.org/abs/2608.04347">here</Ext>),
+                and model editing methods such as task arithmetic (
+                <Ext href="https://iclr.cc/virtual/2026/poster/10010981">ICLR 2026</Ext>), and interned at{' '}
+                <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Microsoft&nbsp;Research</strong>.
+                This past summer, I was at <Ext href="https://www.lila.ai/">Lila&nbsp;Sciences</Ext>.
+              </p>
+            </div>
           </div>
 
           {/* Two short lines, each ending left of x=340, where a horizontal
