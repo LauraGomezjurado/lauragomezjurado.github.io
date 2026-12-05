@@ -67,18 +67,21 @@ export default function Hero() {
         priority
       />
 
-      <div className="px-5 pb-16 pt-2 sm:px-8 md:absolute md:inset-0 md:flex md:items-center md:px-12 md:pb-8 md:pt-0">
+      <div className="px-5 pb-16 pt-2 sm:px-8 md:absolute md:inset-0 md:flex md:[align-items:safe_center] md:px-12 md:pb-8 md:pt-8">
         <div className="max-w-[26rem]">
-          <div ref={nameRef}>
+          {/* The portrait sits beside the name. Stacked above it, the column
+              was about 740px tall and ran past the top of a 731px-high
+              laptop window. */}
+          <div ref={nameRef} className="flex items-center gap-5">
             <img
               src="/images/small/about/portrait-research.webp"
               alt="Laura Gomezjurado"
               width="480"
               height="600"
               fetchPriority="high"
-              className="mb-6 w-[88px] md:w-[104px]"
+              className="w-[64px] shrink-0 md:w-[76px]"
             />
-            <h1 className="t-name-sm">Laura Gomezjurado</h1>
+            <h1 className="t-name-sm md:whitespace-nowrap">Laura Gomezjurado</h1>
           </div>
 
           <div ref={metaRef}>
