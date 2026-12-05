@@ -99,10 +99,11 @@ export default function Hero() {
                 (Anthropic) and{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Prof.&nbsp;Jacob&nbsp;Andreas</strong>{' '}
                 (MIT) on <Ext href="https://sparai.org/attachments/proposals/reci1DhApjFAtQx7L/deploying-programmatic-attention-google-docs.pdf">deploying programmatic attention in real transformers</Ext>.
-                On the optimizer side, I&rsquo;ve worked on distributed and large-scale training (
+                On the optimizer side, I&rsquo;ve worked on optimization and training dynamics (
                 <Ext href="https://arxiv.org/abs/2605.16341">here</Ext>,{' '}
                 <Ext href="https://arxiv.org/abs/2610.17285">here</Ext>,{' '}
-                <Ext href="https://arxiv.org/abs/2610.22623">here</Ext>).
+                <Ext href="https://arxiv.org/abs/2610.22623">here</Ext>,{' '}
+                <Ext href="https://arxiv.org/abs/2604.13082">here</Ext>).
               </p>
               <p>
                 I have also worked on alignment, studying introspection for detecting misalignment
