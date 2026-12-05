@@ -52,9 +52,12 @@ export function PaperGround() {
   )
 }
 
+// Not drawn on touch screens (see .paper-grain in index.css): a fixed,
+// blended layer of live SVG noise over the whole page is more than iPhone
+// Safari can repaint while scrolling, and it left the page blank in patches.
 export function PaperGrain() {
   return (
-    <div aria-hidden="true" className="fixed inset-0 pointer-events-none" style={{ zIndex: 50 }}>
+    <div aria-hidden="true" className="paper-grain fixed inset-0 pointer-events-none" style={{ zIndex: 50 }}>
       {/* Fine fibre */}
       <Grain
         id="paper-fine"

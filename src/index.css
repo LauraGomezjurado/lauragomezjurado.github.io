@@ -830,6 +830,13 @@ section[id] {
      unpainted while scrolling. GSAP animates elements inside the sections,
      never the sections themselves. */
 }
+/* The paper grain is a fixed full-screen layer of SVG turbulence blended over
+   the whole page. iPhone Safari cannot repaint that while scrolling: parts of
+   the page broke up and went white. Touch screens get the flat paper only. */
+@media (hover: none) and (pointer: coarse) {
+  .paper-grain { display: none; }
+}
+
 /* About and Research size to their content. */
 section#about, section#portfolio { min-height: 0; }
 
