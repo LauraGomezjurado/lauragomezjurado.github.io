@@ -94,12 +94,12 @@ export default function Hero() {
                 student at{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Stanford</strong>{' '}
                 working on efficient training of transformers, mainly sparse attention and
-                optimization. Through SPAR, I currently work with{' '}
+                optimizer design. Through SPAR, I currently work with{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Belinda&nbsp;Li</strong>{' '}
                 (Anthropic) and{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Prof.&nbsp;Jacob&nbsp;Andreas</strong>{' '}
                 (MIT) on <Ext href="https://sparai.org/attachments/proposals/reci1DhApjFAtQx7L/deploying-programmatic-attention-google-docs.pdf">deploying programmatic attention in real transformers</Ext>.
-                On the optimizer side, I&rsquo;ve worked on optimization and training dynamics (
+                I&rsquo;ve done work on optimization and training dynamics (
                 <Ext href="https://arxiv.org/abs/2605.16341">here</Ext>,{' '}
                 <Ext href="https://arxiv.org/abs/2610.17285">here</Ext>,{' '}
                 <Ext href="https://arxiv.org/abs/2610.22623">here</Ext>,{' '}
