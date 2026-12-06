@@ -94,7 +94,7 @@ export default function Hero() {
                 student at{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Stanford</strong>{' '}
                 working on efficient training of transformers, mainly sparse attention and
-                optimizer design. Through SPAR, I currently work with{' '}
+                optimization. Through SPAR, I currently work with{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Belinda&nbsp;Li</strong>{' '}
                 (Anthropic) and{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Prof.&nbsp;Jacob&nbsp;Andreas</strong>{' '}
