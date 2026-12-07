@@ -11,7 +11,7 @@ const MUTED = '#5b5b5b'
 const QUIET = '#93949A'
 const RULE = '#D9D8D4'
 const CARD_LINE = '#E3E2DD'
-const CARD_BG = '#FDFCFA'
+const CARD_BG = '#FFFFFF'
 const ACCENT = '#94566a'          // madder
 const ACCENT_TINT = '#f7eef2'
 const LINK = '#5b3a8a'
@@ -383,7 +383,7 @@ function LensCard({ title, sub, rules, accent }) {
       border: `1px solid #d4cebf`,
       borderTop: `2px solid ${accent ? ACCENT : INK}`,
       borderRadius: '6px',
-      background: '#FDFCFA',
+      background: '#FFFFFF',
       padding: '0.95rem 1rem 1rem',
     }}>
       <div style={{

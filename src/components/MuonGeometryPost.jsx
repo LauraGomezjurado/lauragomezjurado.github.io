@@ -172,7 +172,7 @@ function GScionAlgorithm() {
       borderRadius: '6px',
       padding: '1.1rem 1.25rem',
       margin: '2rem auto',
-      background: '#FDFCFA'
+      background: '#FFFFFF'
     }}>
       <div style={{
         fontFamily: "'Karla', system-ui, sans-serif",
@@ -222,7 +222,7 @@ function GeometryDuel() {
         borderTop: '2px solid #1a1a1a',
         borderRadius: '6px',
         padding: '1.05rem 1.15rem',
-        background: '#FDFCFA',
+        background: '#FFFFFF',
       }}>
         <div style={{
           fontFamily: "'Karla', system-ui, sans-serif",
@@ -252,7 +252,7 @@ function GeometryDuel() {
         borderTop: '2px solid #b8531f',
         borderRadius: '6px',
         padding: '1.05rem 1.15rem',
-        background: '#FDFCFA',
+        background: '#FFFFFF',
       }}>
         <div style={{
           fontFamily: "'Karla', system-ui, sans-serif",
@@ -674,7 +674,7 @@ export default function MuonGeometryPost() {
           fontFamily: "'Karla', system-ui, sans-serif",
           fontSize: '0.78rem',
           color: '#3a3a3a',
-          background: '#FDFCFA',
+          background: '#FFFFFF',
           border: '1px solid #E3E2DD',
           borderRadius: '4px',
           padding: '1rem 1.1rem',

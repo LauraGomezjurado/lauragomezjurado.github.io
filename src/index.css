@@ -45,8 +45,8 @@ html {
   /* Declared slightly light of target: the grain in PaperBackground multiplies
      it down to --paper-rendered, which is the value plates are painted on.
      Both live in src/design-tokens.json. */
-  --paper:          #FDFCFA;
-  --paper-rendered: #FDFCFA;
+  --paper:          #FFFFFF;
+  --paper-rendered: #FFFFFF;
   --paper-recess:   #F2F1ED;
 
   /* Ink. Never black - black is a terminal, not a pen. */

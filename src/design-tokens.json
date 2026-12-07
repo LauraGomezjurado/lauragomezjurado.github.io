@@ -15,8 +15,8 @@
     "never drift apart in silence again."
   ],
   "paper": {
-    "declared": "#FDFCFA",
-    "rendered": "#FDFCFA",
+    "declared": "#FFFFFF",
+    "rendered": "#FFFFFF",
     "note": "declared is what :root sets. rendered is the background the plates are painted on. The grain layer sits above both page and plates, so the two values are equal."
   },
   "ink": {
