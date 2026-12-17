@@ -59,8 +59,8 @@ export const papers = [
     title: 'Introspecting Alignment Shifts Beyond Behaviors Implanted Through Fine-Tuning',
     authors: 'Kotaro Yoshida, Laura Gomezjurado Gonzalez, Yukinori Yamamoto, Yuji Naraki, Ryotaro Shimizu, Wenya Wang',
     me: 'Laura Gomezjurado Gonzalez',
-    venue: 'arXiv preprint',
-    date: 'Aug 2026',
+    venue: 'ICLR',
+    date: '2027',
     summary:
       'Introspection is the idea that a language model could describe its own activations, for example the changes caused by fine-tuning. So far this has only been studied on behaviors deliberately trained into a model, but fine-tuning can also weaken alignment as a side effect. We built a dataset of these unintended shifts and designed DAIA, an adapter that takes as input both the base model’s activations and their change under fine-tuning. Adapters trained on this dataset generalized to unseen fine-tuned models and safety categories, and DAIA outperformed earlier introspection adapters.',
     links: { Paper: 'https://arxiv.org/abs/2608.04347' },

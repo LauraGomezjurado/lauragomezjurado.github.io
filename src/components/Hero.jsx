@@ -107,7 +107,7 @@ export default function Hero() {
               </p>
               <p>
                 I have also worked on alignment, studying introspection for detecting misalignment
-                (<Ext href="https://arxiv.org/abs/2608.04347">here</Ext>) and, with{' '}
+                (<Ext href="https://openreview.net/forum?id=pCBz41FHGN">ICLR 2027</Ext>) and, with{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Uzay&nbsp;Macar</strong>{' '}
                 (Anthropic), the monitorability of unverbalized reasoning. Previously, I studied
                 model editing methods such as task arithmetic (

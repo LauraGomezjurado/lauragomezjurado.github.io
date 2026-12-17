@@ -28,6 +28,12 @@ function Paper({ href, children }) {
  */
 const newsItems = [
   {
+    date: 'Dec 2026',
+    year: '2026',
+    content: <><Paper href="https://openreview.net/forum?id=pCBz41FHGN">Introspecting Alignment Shifts Beyond Behaviors Implanted Through Fine-Tuning</Paper> at ICLR 2027.</>,
+    badge: 'Paper',
+  },
+  {
     date: 'Nov 2026',
     year: '2026',
     content: <>Interviewed by <a href="https://ngc.nikkei.com/hclab/article/DGXZQOLM168G20W6A111C2000000/" target="_blank" rel="noopener noreferrer" className="link-editorial">Nikkei HC Lab</a>.</>,
