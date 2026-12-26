@@ -94,7 +94,7 @@ export default function Hero() {
                 student at{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Stanford</strong>{' '}
                 working on training language models that are both efficient and interpretable,
-                mainly through sparse attention. Through SPAR, I currently work with{' '}
+                mainly via sparse attention. Through SPAR, I currently work with{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Belinda&nbsp;Li</strong>{' '}
                 (Anthropic) and{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Prof.&nbsp;Jacob&nbsp;Andreas</strong>{' '}
