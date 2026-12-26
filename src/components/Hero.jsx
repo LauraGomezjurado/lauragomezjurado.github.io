@@ -85,7 +85,7 @@ export default function Hero() {
           </div>
 
           <div ref={metaRef}>
-            {/* Two paragraphs: current work, then earlier work. Each "here"
+            {/* Two paragraphs: current and safety work, then optimization and earlier work. Each "here"
                 links one paper from src/data/research.js. */}
             <div className="mt-5 space-y-4 text-[16px] leading-[1.65] md:text-[16.5px]" style={{ color: 'var(--ink)' }}>
               <p>
@@ -93,24 +93,26 @@ export default function Hero() {
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>computer science</strong>{' '}
                 student at{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Stanford</strong>{' '}
-                working on efficient training of transformers, mainly sparse attention and
-                optimization. Through SPAR, I currently work with{' '}
+                working on training language models that are both efficient and interpretable,
+                mainly through sparse attention. Through SPAR, I currently work with{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Belinda&nbsp;Li</strong>{' '}
                 (Anthropic) and{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Prof.&nbsp;Jacob&nbsp;Andreas</strong>{' '}
                 (MIT) on <Ext href="https://sparai.org/attachments/proposals/reci1DhApjFAtQx7L/deploying-programmatic-attention-google-docs.pdf">deploying programmatic attention in real transformers</Ext>.
+                I have also worked on monitoring models for misalignment, studying introspection with{' '}
+                <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Kotaro&nbsp;Yoshida</strong>{' '}
+                (<Ext href="https://openreview.net/forum?id=pCBz41FHGN">ICLR 2027</Ext>) and the
+                monitorability of unverbalized reasoning with{' '}
+                <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Uzay&nbsp;Macar</strong>{' '}
+                (Anthropic).
+              </p>
+              <p>
                 I&rsquo;ve done work on optimization and training dynamics (
                 <Ext href="https://arxiv.org/abs/2605.16341">here</Ext>,{' '}
                 <Ext href="https://arxiv.org/abs/2610.17285">here</Ext>,{' '}
                 <Ext href="https://arxiv.org/abs/2610.22623">here</Ext>,{' '}
                 <Ext href="https://arxiv.org/abs/2604.13082">here</Ext>).
-              </p>
-              <p>
-                I have also worked on alignment, studying introspection for detecting misalignment with{' '}
-                <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Kotaro&nbsp;Yoshida</strong>{' '}
-                (<Ext href="https://openreview.net/forum?id=pCBz41FHGN">ICLR 2027</Ext>) and, with{' '}
-                <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Uzay&nbsp;Macar</strong>{' '}
-                (Anthropic), the monitorability of unverbalized reasoning. Previously, I studied
+                Previously, I studied
                 model editing methods such as task arithmetic (
                 <Ext href="https://iclr.cc/virtual/2026/poster/10010981">ICLR 2026</Ext>) and interned at{' '}
                 <strong className="font-semibold" style={{ color: 'var(--ink-strong)' }}>Microsoft&nbsp;Research</strong>.
